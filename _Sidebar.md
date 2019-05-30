@@ -18,3 +18,4 @@
 **Project Documentation**
 
 **Bibliography**
+* [Research Paper](https://github.com/dbpedia/linking/wiki/Research-Papers)
