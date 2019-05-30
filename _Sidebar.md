@@ -9,7 +9,7 @@
 * [Previous Work]()
 
 **Data set**
-* [Data]()
+* [Data](https://github.com/dbpedia/linking/wiki/DataSet)
 
 **Project Setup**
 * [Configuration](https://github.com/dbpedia/linking/wiki/Configuration)
