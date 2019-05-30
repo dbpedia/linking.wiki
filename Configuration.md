@@ -1,0 +1,28 @@
+## Hardware:
+
+1. Preferable hardware is a GPU system. <br>
+ For example, 2 NVIDIA TESLA K80 (or similar) with space 100GB. 
+1. Google Colab (https://colab.research.google.com/notebooks/welcome.ipynb#recent=true) 
+
+## Software: 
+1. Ontology (source ontology and target ontology) parsing
+   1. Eclipse (version Mars or any newer release) 
+   1.  Java (1.8 or any newer release) 
+   1.  Maven (m2 eclipse) 
+   1.  OWL API (https://github.com/owlcs/owlapi) 
+   1.  Apache Jena (https://jena.apache.org/) 
+
+2. Data Manipulation 
+    1. Python 3.6.5 
+
+3. Neural Network and visualization 
+   1. pytorch (https://pytorch.org/) <br>
+      Version - 1.1.0 
+   1. keras (https://keras.io/) <br>
+      Version - 2.2.4 
+   1. tensorflow (https://www.tensorflow.org/) <br>
+      Version - 1.13.1
+
+4. python packages 
+   1. nltk, re, json, traceback, numpy,  datetime, operator, math, collections 
+   1. fastText (https://github.com/facebookresearch/fastText.git) 
