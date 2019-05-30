@@ -3,6 +3,7 @@
 * [Home](https://github.com/dbpedia/linking/wiki)
 
 **Project Timeline**
+* [Timeline](https://github.com/dbpedia/linking/wiki/Timeline)
 
 **Getting Started**
 * [Introduction]()
