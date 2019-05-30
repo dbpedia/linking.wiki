@@ -1,5 +1,4 @@
 **Wiki**
-
 * [Home](https://github.com/dbpedia/linking/wiki)
 
 **Project Timeline**
@@ -13,8 +12,7 @@
 * [Data]()
 
 **Project Setup**
-
-* [Configuration]()
+* [Configuration](https://github.com/dbpedia/linking/wiki/Configuration)
 * [Setup Guide]()
 
 **Project Documentation**
