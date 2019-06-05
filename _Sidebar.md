@@ -12,9 +12,9 @@
 * [Data](https://github.com/dbpedia/linking/wiki/DataSet)
 
 **Project Setup**
-* [Project Structure]()
 * [Configuration](https://github.com/dbpedia/linking/wiki/Configuration)
 * [Setup Guide]()
+* [Project Structure & Flow]()
 
 **Project Documentation**
 
