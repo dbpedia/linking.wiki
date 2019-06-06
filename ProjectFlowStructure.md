@@ -46,7 +46,7 @@ Using both of these, we have populated necessary information for Class/Concept, 
 <table>
 <tr>
 <td>
-<img src="https://github.com/dbpedia/linking/blob/master/diagrams/WebHomeComponent.png" height="200" width="250"/>
+<img src="https://github.com/dbpedia/linking/blob/master/diagrams/WebHomeComponent.png" height="200" width="300"/>
 </td>
 </tr><tr>
 <td>Ontology Similarity HomePage</td>
@@ -58,9 +58,36 @@ The Java component is for reading and parsing the source and target ontology and
 **2. Python Component**
 ***
 
-1. [The first part](#2_1) modifying labels for each class/concept, object property and relation. We have used the following techniques. <br>
+1. [The first part](#2.1) modifying labels for each class/concept, object property and relation. We have used the following techniques. <br>
   a. Remove special characters like "'", "_", "-", "/", "(", ")", "," <br>
   b. Remove stop words like "of","the","system","a","all","at","or", "and", "to", "with". <br>
   c. Use lemmatization (https://www.nltk.org) <br>
   d. Change roman letters to numeric. <br>
   e. Change abbreviation to full form. (specific to Anatomy Data set)<br>
+
+1. [The second part](#2.2) is creating a dictionary from the labels of each class, object property, and relation. The dictionary contains the unique number of words in both source and target ontology.
+**The Anatomy data set contains 2121 words.**
+
+For example in Anatomy Data set,
+`http://human.owl#NCI_C32308(Choroid_Plexus_of_the_Fourth_Ventricle)` is an entity from human ontology. In the dictionary `"Choroid", "plexus", "fourth", and "ventricle"` will be added.
+
+We have used different visualizations to find the frequency of the words and helped to identify the `stop words`, `word abbreviation` etc.
+
+<table>
+<tr>
+<td>
+<img src="https://github.com/dbpedia/linking/blob/master/diagrams/dict_freq_plot.png" height="200" width="500"/>
+</td>
+</tr><tr>
+<td>Line graph for each Dictionary Word Frequency</td>
+</tr>
+</table>
+
+<tr>
+<td>
+<img src="https://github.com/dbpedia/linking/blob/master/diagrams/dict_word_cloud.png" height="200" width="500"/>
+</td>
+</tr><tr>
+<td>Word Cloud for Dictionary Word</td>
+</tr>
+</table>
