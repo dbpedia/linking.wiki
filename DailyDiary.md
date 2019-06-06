@@ -11,9 +11,10 @@ We have also tried FaCT++ reasoner.
 
 ```diff
 + Accomplished : <br>
- This text will be Green 
+Reading and Parsing Ontology file is done. Web component is also created, where a user can upload source and <br>target ontology and get json output for classes/concepts, Object Property, and Relation.
 - Pending : <br>
-This text will be red 
+The model/java pojo class created according to the Anatomy dataset. In future, it will be modified according to <br> other data sets.
 ```
 ### Week-2 (Jun 2, 2019 - Jun 9, 2019)
-1) Reading 
+1) [Reading Json Files and Modifying labels](https://github.com/dbpedia/linking/wiki/ProjectFlowStructure/#2.1) of each class, object property, and relation.
+2) 
