@@ -46,7 +46,7 @@ Using both of these, we have populated necessary information for Class/Concept, 
 <table>
 <tr>
 <td>
-<img src="https://github.com/dbpedia/linking/blob/master/diagrams/WebHomeComponent.png" height="200" width="300"/>
+<img src="https://github.com/dbpedia/linking/blob/master/diagrams/WebHomeComponent.png" height="200" width="500"/>
 </td>
 </tr><tr>
 <td>Ontology Similarity HomePage</td>
@@ -76,16 +76,16 @@ We have used different visualizations to find the frequency of the words and hel
 <table>
 <tr>
 <td>
-<img src="https://github.com/dbpedia/linking/blob/master/diagrams/dict_freq_plot.png" height="200" width="500"/>
+<img src="https://github.com/dbpedia/linking/blob/master/diagrams/dict_freq_plot.png" height="300" width="800"/>
 </td>
 </tr><tr>
-<td>Line graph for each Dictionary Word Frequency</td>
+<td>Line graph for first top 100 Dictionary Word with Frequency</td>
 </tr>
 </table>
-
+<table>
 <tr>
 <td>
-<img src="https://github.com/dbpedia/linking/blob/master/diagrams/dict_word_cloud.png" height="200" width="500"/>
+<img src="https://github.com/dbpedia/linking/blob/master/diagrams/dict_word_cloud.png" height="400" width="800"/>
 </td>
 </tr><tr>
 <td>Word Cloud for Dictionary Word</td>
