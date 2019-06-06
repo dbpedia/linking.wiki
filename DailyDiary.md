@@ -9,15 +9,11 @@ We have tried different multipart libraries and end up using Apache File upload 
 We have also tried FaCT++ reasoner.
 5. Anonymous meta information (e.g. Restriction, equivalent, disjoint classes of the immediate parent class) are added.
 
-<span style="color:#FF0000">
-Accomplished : <br>
- This text will be red 
-</span>
-
-<span style="color:#FF0000">
-Pending : <br>
+```diff
++ Accomplished : <br>
+ This text will be Green 
+- Pending : <br>
 This text will be red 
-</span>
-
+```
 ### Week-2 (Jun 2, 2019 - Jun 9, 2019)
 1) Reading 
