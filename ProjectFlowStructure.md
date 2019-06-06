@@ -7,7 +7,7 @@ The following steps are specific to [Anatomy Data Set](https://github.com/dbpedi
 1. Java Component
 ***
 
-1. The first part is identifying the information need to be captured which can be used later in the similarity process.
+1. [The first part](#1.1) is identifying the information need to be captured which can be used later in the similarity process.
 For the linking process, we have considered the following information of a class. <br> 
   a. Label of the class. <br>
   b. IRI of the class. <br>
