@@ -46,9 +46,21 @@ Using both of these, we have populated necessary information for Class/Concept, 
 <table>
 <tr>
 <td>
-<img src="https://github.com/dbpedia/linking/blob/master/diagrams/WebHomeComponent.png" height="200" width="200"/>
+<img src="https://github.com/dbpedia/linking/blob/master/diagrams/WebHomeComponent.png" height="200" width="250"/>
 </td>
 </tr><tr>
 <td>Ontology Similarity HomePage</td>
 </tr>
 </table>
+
+The Java component is for reading and parsing the source and target ontology and produce JSON files which contain all the information.
+
+**2. Python Component**
+***
+
+1. [The first part](#2.1) modifying labels for each class/concept, object property and relation. We have used the following techniques. <br>
+  a. Remove special characters like "'", "_", "-", "/", "(", ")", "," <br>
+  b. Remove stop words like "of","the","system","a","all","at","or", "and", "to", "with". <br>
+  c. Use lemmatization (https://www.nltk.org) <br>
+  d. Change roman letters to numeric. <br>
+  e. Change abbreviation to full form. (specific to Anatomy Data set)<br>
