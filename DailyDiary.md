@@ -9,12 +9,12 @@ We have tried different multipart libraries and end up using Apache File upload 
 We have also tried FaCT++ reasoner.
 5. Anonymous meta information (e.g. Restriction, equivalent, disjoint classes of the immediate parent class) are added.
 
-```diff
-+ Accomplished : 
-Reading and Parsing Ontology file is done. Web component is also created, where a user can upload source and target ontology and get JSON output for classes/concepts, Object Property, and Relation.
-- Pending : 
-The model/java POJO class created according to the Anatomy dataset. In the future, it will be modified according to other data sets.
-```
+
+_Accomplished_ 
+Reading and Parsing Ontology file is done. Web component is also created, where a user can upload source and target ontology and get JSON output for classes/concepts, Object Property, and Relation.<br>
+_Pending_ 
+The model/java POJO class created according to the Anatomy dataset. In the future, it will be modified according to other data sets.<br>
+
 ### Week-2 (Jun 2, 2019 - Jun 9, 2019)
 1) [Reading JSON Files and Modifying labels](https://github.com/dbpedia/linking/wiki/ProjectFlowStructure/#2.1) of each class, object property, and relation.
 2) 
