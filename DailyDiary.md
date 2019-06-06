@@ -18,4 +18,4 @@ The model/java POJO class created according to the Anatomy dataset. In the futur
 ### Week-2 (Jun 2, 2019 - Jun 9, 2019)
 1) [Reading JSON Files and Modifying labels](https://github.com/dbpedia/linking/wiki/ProjectFlowStructure#2.1) of each class, object property, and relation.
 2) Creating a [Dictionary](https://github.com/dbpedia/linking/wiki/ProjectFlowStructure#2.2) from the source and target ontologies.
-Using different visualizations to clean and prune the labels of classes.
+Using different visualizations to clean and prune the labels of classes. We have done these two steps number of times to get correct dictionary values.
