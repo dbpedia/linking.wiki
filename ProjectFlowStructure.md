@@ -6,8 +6,7 @@ The following steps are specific to [Anatomy Data Set](https://github.com/dbpedi
 
 **1. Java Component**
 ***
-
-1. [The first part](#1.1) is identifying the information need to be captured which can be used later in the similarity process.
+<h6>1.1. The first part</h6> is identifying the information need to be captured which can be used later in the similarity process.
 For the linking process, we have considered the following information of a class. <br> 
   a. Label of the class. <br>
   b. IRI of the class. <br>
@@ -35,13 +34,13 @@ We have also created Model class for Object Property and Relation which will be 
 </tr>
 </table>
 
-2. [The second part](1.2) is parsing of ontology. We have used two main components. <br>
+<h6>1.2. The second part</h6> is parsing of ontology. We have used two main components. <br>
    2.a [OWL API](https://github.com/owlcs/owlapi/) <br>
    2.b [HermiT Reasoner](http://www.hermit-reasoner.com/java.html) <br>
 
 Using both of these, we have populated necessary information for Class/Concept, Object Property, and Relation such as label, IRI, Parent class, Child class, Equivalent class, Disjoint class, and restriction.  
 
-3. [The third part](1.3) is creating a web component which will be used to upload the source and target ontology (example human and mouse ontology for Anatomy Dataset)
+<h6>1.3. The third part</h6> is creating a web component which will be used to upload the source and target ontology (example human and mouse ontology for Anatomy Dataset)
 
 <table>
 <tr>
@@ -58,14 +57,14 @@ The Java component is for reading and parsing the source and target ontology and
 **2. Python Component**
 ***
 
-<h6>1. The First part</h6> is modifying labels for each class/concept, object property and relation. We have used the following techniques. <br>
+<h6>2.1. The First part</h6> is modifying labels for each class/concept, object property and relation. We have used the following techniques. <br>
   a. Remove special characters like "'", "_", "-", "/", "(", ")", "," <br>
   b. Remove stop words like "of","the","system","a","all","at","or", "and", "to", "with". <br>
   c. Use lemmatization (https://www.nltk.org) <br>
   d. Change roman letters to numeric. <br>
   e. Change abbreviation to full form. (specific to Anatomy Data set)<br>
 
-<h6>2. The second part</h6> is creating a dictionary from the labels of each class, object property, and relation. The dictionary contains the unique number of words in both source and target ontology.
+<h6>2.2. The second part</h6> is creating a dictionary from the labels of each class, object property, and relation. The dictionary contains the unique number of words in both source and target ontology.
 **The Anatomy data set contains unique 2121 words.**
 
 For example in Anatomy Data set,
@@ -92,7 +91,7 @@ We have used different visualizations to find the frequency of the words and hel
 </tr>
 </table>
 
-<h6>3. The Third part</h6> is converting each dictionary word to vector form. For this, we have used a pre-trained embedding model named [FastText](https://github.com/facebookresearch/fastText). It will generate 300D vector for each word.
+<h6>2.3. The Third part</h6> is converting each dictionary word to vector form. For this, we have used a pre-trained embedding model named [FastText](https://github.com/facebookresearch/fastText). It will generate 300D vector for each word.
 
 The following image shows the vector value distribution of all words in the dictionary.
 
