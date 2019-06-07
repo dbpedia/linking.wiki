@@ -65,7 +65,7 @@ The Java component is for reading and parsing the source and target ontology and
   d. Change roman letters to numeric. <br>
   e. Change abbreviation to full form. (specific to Anatomy Data set)<br>
 
-<h6 name="2.2">1. The second part</h6> is creating a dictionary from the labels of each class, object property, and relation. The dictionary contains the unique number of words in both source and target ontology.
+<h6 id="#2.2">1. The second part</h6> is creating a dictionary from the labels of each class, object property, and relation. The dictionary contains the unique number of words in both source and target ontology.
 **The Anatomy data set contains 2121 words.**
 
 For example in Anatomy Data set,
