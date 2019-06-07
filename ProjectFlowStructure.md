@@ -115,6 +115,6 @@ The following image shows a 3D vector presentation of all words in the dictionar
 <img src="https://github.com/dbpedia/linking/blob/master/diagrams/Dict_Word_projector.png" height="400" width="800"/>
 </td>
 </tr><tr>
-<td>Vector value distribution of all words in the dictionary</td>
+<td>Vector representation of all words in the dictionary</td>
 </tr>
 </table>  
