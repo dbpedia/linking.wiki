@@ -16,6 +16,7 @@ _Pending_ :
 The model/java POJO class created according to the Anatomy dataset. In the future, it will be modified according to other data sets.<br>
 
 ### Week-2 (Jun 2, 2019 - Jun 9, 2019)
-1) [Reading JSON Files and Modifying labels](https://github.com/dbpedia/linking/wiki/Timeline#week-12-aug-12-2019---aug-18-2019) of each class, object property, and relation.
+1) [Reading JSON Files and Modifying labels](https://github.com/dbpedia/linking/wiki/ProjectFlowStructure/#2.2) of each class, object property, and relation.
+1) <a href="https://github.com/dbpedia/linking/wiki/ProjectFlowStructure/#2.2">Reading JSON Files and Modifying labels</a> of each class, object property, and relation.
 2) Creating a [[Dictionary|ProjectFlowStructure#2.2]] from the source and target ontologies.
 Using different visualizations to clean and prune the labels of classes. We have done these two steps number of times to get correct dictionary values.
