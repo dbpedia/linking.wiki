@@ -58,14 +58,14 @@ The Java component is for reading and parsing the source and target ontology and
 **2. Python Component**
 ***
 
-1. [First Part](#frst_part) modifying labels for each class/concept, object property and relation. We have used the following techniques. <br>
+1. [First Part](#2.1) modifying labels for each class/concept, object property and relation. We have used the following techniques. <br>
   a. Remove special characters like "'", "_", "-", "/", "(", ")", "," <br>
   b. Remove stop words like "of","the","system","a","all","at","or", "and", "to", "with". <br>
   c. Use lemmatization (https://www.nltk.org) <br>
   d. Change roman letters to numeric. <br>
   e. Change abbreviation to full form. (specific to Anatomy Data set)<br>
 
-1. <span id="2.2">The second part</span> is creating a dictionary from the labels of each class, object property, and relation. The dictionary contains the unique number of words in both source and target ontology.
+1. [The second part](#2.2) is creating a dictionary from the labels of each class, object property, and relation. The dictionary contains the unique number of words in both source and target ontology.
 **The Anatomy data set contains 2121 words.**
 
 For example in Anatomy Data set,
