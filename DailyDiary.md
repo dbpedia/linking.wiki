@@ -1,11 +1,11 @@
 *** The following things are done. ***
 
 ### Week-1 (May 27, 2019 - Jun 2, 2019)
-1. [Model class](https://github.com/dbpedia/linking/wiki/ProjectFlowStructure/#1.1) for the class/concept of ontology.
-2. [Model class](https://github.com/dbpedia/linking/wiki/ProjectFlowStructure/#1.1) for the Object Property and Relation (i.e parent, child, equivalent, disjoint, restriction)
-3. [Web Component](https://github.com/dbpedia/linking/wiki/ProjectFlowStructure/#1.3), Created a web page to upload multiple files (i.e source and target ontology) from a browser (Tested in Firefox only).<br>
+1. [Model class](https://github.com/dbpedia/linking/wiki/ProjectFlowStructure#11-the-first-part) for the class/concept of ontology.
+2. [Model class](https://github.com/dbpedia/linking/wiki/ProjectFlowStructure#11-the-first-part) for the Object Property and Relation (i.e parent, child, equivalent, disjoint, restriction)
+3. [Web Component](https://github.com/dbpedia/linking/wiki/ProjectFlowStructure#13-the-third-part), Created a web page to upload multiple files (i.e source and target ontology) from a browser (Tested in Firefox only).<br>
 We have tried different multipart libraries and end up using Apache File upload util.
-4. [Ontology Parsing](https://github.com/dbpedia/linking/wiki/ProjectFlowStructure/#1.2) using OWL API and HermiT reasoner.<br>
+4. [Ontology Parsing](https://github.com/dbpedia/linking/wiki/ProjectFlowStructure#12-the-second-part) using OWL API and HermiT reasoner.<br>
 We have also tried FaCT++ reasoner.
 5. Anonymous meta information (e.g. Restriction, equivalent, disjoint classes of the immediate parent class) are added.
 
@@ -16,7 +16,8 @@ _Pending_ :
 The model/java POJO class created according to the Anatomy dataset. In the future, it will be modified according to other data sets.<br>
 
 ### Week-2 (Jun 2, 2019 - Jun 9, 2019)
-1) [Reading JSON Files and Modifying labels](https://github.com/dbpedia/linking/wiki/ProjectFlowStructure/#2.2) of each class, object property, and relation.
-1) <a href="https://github.com/dbpedia/linking/wiki/ProjectFlowStructure/#2.2">Reading JSON Files and Modifying labels</a> of each class, object property, and relation.
-2) Creating a [[Dictionary|ProjectFlowStructure#2.2]] from the source and target ontologies.
+1) [Reading JSON Files and Modifying labels](https://github.com/dbpedia/linking/wiki/ProjectFlowStructure#21-the-first-part) of each class, object property, and relation.
+2) Creating a [Dictionary](https://github.com/dbpedia/linking/wiki/ProjectFlowStructure#21-the-first-part) from the source and target ontologies.
 Using different visualizations to clean and prune the labels of classes. We have done these two steps number of times to get correct dictionary values.
+3) Use different pre-trained embedding model like Word2Vec, Infersent, FastText to convert dictionary labels to vectors.
+[FastText](https://github.com/dbpedia/linking/wiki/ProjectFlowStructure#23-the-third-part) works better compare to others.
