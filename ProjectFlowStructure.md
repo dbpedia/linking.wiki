@@ -36,7 +36,7 @@ We have also created Model class for Object Property and Relation which will be 
 
 <h6>1.2. The second part</h6> is parsing of ontology. We have used two main components. <br>
    2.a <a href="https://github.com/owlcs/owlapi/">OWL API</a> <br>
-   2.b [HermiT Reasoner](http://www.hermit-reasoner.com/java.html) <br>
+   2.b <a href="http://www.hermit-reasoner.com/java.html">HermiT Reasoner</a> <br>
 
 Using both of these, we have populated necessary information for Class/Concept, Object Property, and Relation such as label, IRI, Parent class, Child class, Equivalent class, Disjoint class, and restriction.  
 
@@ -57,7 +57,7 @@ The Java component is for reading and parsing the source and target ontology and
 **2. Python Component**
 ***
 
-<h6>2.1. The First part</h6> is modifying labels for each class/concept, object property and relation. We have used the following techniques. <br>
+<h6>2.1. The First part</h6> is modifying labels for each class/concept, object property, and relation. We have used the following techniques. <br>
   a. Remove special characters like "'", "_", "-", "/", "(", ")", "," <br>
   b. Remove stop words like "of","the","system","a","all","at","or", "and", "to", "with". <br>
   c. Use lemmatization (https://www.nltk.org) <br>
@@ -91,7 +91,7 @@ We have used different visualizations to find the frequency of the words and hel
 </tr>
 </table>
 
-<h6>2.3. The Third part</h6> is converting each dictionary word to vector form. For this, we have used a pre-trained embedding model named [FastText](https://github.com/facebookresearch/fastText). It will generate 300D vector for each word.
+<h6>2.3. The Third part</h6> is converting each dictionary word to vector form. For this, we have used a pre-trained embedding model named <a href="https://github.com/facebookresearch/fastText">FastText</a>. It will generate 300D vector for each word.
 
 The following image shows the vector value distribution of all words in the dictionary.
 
