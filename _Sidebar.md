@@ -3,7 +3,7 @@
 
 **Project Timeline**
 * [Timeline](https://github.com/dbpedia/linking/wiki/Timeline)
-* [Daily Diary]()
+* [Daily Diary](https://github.com/dbpedia/linking/wiki/DailyDiary)
 
 **Getting Started**
 * [Introduction]()
