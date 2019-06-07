@@ -35,7 +35,7 @@ We have also created Model class for Object Property and Relation which will be 
 </table>
 
 <h6>1.2. The second part</h6> is parsing of ontology. We have used two main components. <br>
-   2.a [OWL API](https://github.com/owlcs/owlapi/) <br>
+   2.a <a href="https://github.com/owlcs/owlapi/">OWL API</a> <br>
    2.b [HermiT Reasoner](http://www.hermit-reasoner.com/java.html) <br>
 
 Using both of these, we have populated necessary information for Class/Concept, Object Property, and Relation such as label, IRI, Parent class, Child class, Equivalent class, Disjoint class, and restriction.  
