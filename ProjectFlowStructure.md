@@ -58,15 +58,15 @@ The Java component is for reading and parsing the source and target ontology and
 **2. Python Component**
 ***
 
-1. [First Part](#2.1) modifying labels for each class/concept, object property and relation. We have used the following techniques. <br>
+<h6>1. The First part</h6> is modifying labels for each class/concept, object property and relation. We have used the following techniques. <br>
   a. Remove special characters like "'", "_", "-", "/", "(", ")", "," <br>
   b. Remove stop words like "of","the","system","a","all","at","or", "and", "to", "with". <br>
   c. Use lemmatization (https://www.nltk.org) <br>
   d. Change roman letters to numeric. <br>
   e. Change abbreviation to full form. (specific to Anatomy Data set)<br>
 
-<h6 id="#2.2">1. The second part</h6> is creating a dictionary from the labels of each class, object property, and relation. The dictionary contains the unique number of words in both source and target ontology.
-**The Anatomy data set contains 2121 words.**
+<h6>2. The second part</h6> is creating a dictionary from the labels of each class, object property, and relation. The dictionary contains the unique number of words in both source and target ontology.
+**The Anatomy data set contains unique 2121 words.**
 
 For example in Anatomy Data set,
 `http://human.owl#NCI_C32308(Choroid_Plexus_of_the_Fourth_Ventricle)` is an entity from human ontology. In the dictionary `"Choroid", "plexus", "fourth", and "ventricle"` will be added.
@@ -91,3 +91,30 @@ We have used different visualizations to find the frequency of the words and hel
 <td>Word Cloud for Dictionary Word</td>
 </tr>
 </table>
+
+<h6>3. The Third part</h6> is converting each dictionary word to vector form. For this, we have used a pre-trained embedding model named [FastText](https://github.com/facebookresearch/fastText). It will generate 300D vector for each word.
+
+The following image shows the vector value distribution of all words in the dictionary.
+
+<table>
+<tr>
+<td>
+<img src="https://github.com/dbpedia/linking/blob/master/diagrams/DictWordDist.png" height="400" width="800"/>
+</td>
+</tr><tr>
+<td>Vector value distribution of all words in the dictionary</td>
+</tr>
+</table>
+
+The following image shows a 3D vector presentation of all words in the dictionary. The following image shows the "stomach" word and it's top 10 nearby words.
+
+
+<table>
+<tr>
+<td>
+<img src="https://github.com/dbpedia/linking/blob/master/diagrams/Dict_Word_projector.png" height="400" width="800"/>
+</td>
+</tr><tr>
+<td>Vector value distribution of all words in the dictionary</td>
+</tr>
+</table>  
