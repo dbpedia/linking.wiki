@@ -15,7 +15,7 @@
 **Project Setup**
 * [Configuration](https://github.com/dbpedia/linking/wiki/Configuration)
 * [Setup Guide]()
-* [Project Structure & Flow]()
+* [Project Structure & Flow](https://github.com/dbpedia/linking/wiki/ProjectFlowStructure)
 
 **Project Documentation**
 
