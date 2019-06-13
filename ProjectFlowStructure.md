@@ -122,11 +122,13 @@ The following image shows a 3D vector presentation of all words in the dictionar
 
 The first similarity metric is Word Mover’s Distance i.e. WMD. It was proposed as a distance function between text documents. It uses normalized Bag of Words and Word Embeddings (e.g., word2vec) to calculate the distance between documents. It measures the dissimilarity between two text documents as the minimum amount of distance that the embedded words of one document need to "travel" to reach the embedded words of another document.
 
-We have used the WMD to find the minimum distance between two entities from source and target ontology. We have converted the distance to similarity by the following equation.
+We have used the WMD to find the minimum distance between two entities from source and target ontology. We have converted the distance to similarity by the following equation. <img src="https://latex.codecogs.com/svg.latex?d(x,y)"/> is the WMD distance from point x to point y.
+
+<img src="https://latex.codecogs.com/svg.latex?\frac{1}{1+d(x,y)}"/>
 
 If we only consider the word similarity based on WMD, the accuracy of predicting correct similar entities is 83.23%.
 
-The second similarity metric is the Cosine similarity. It is a measure of similarity between two non-zero vectors. It is measured by the cosine of the angle between them. Lower the angle between two vectors is more the similarity between them.
+The second similarity metric is the Cosine similarity. It is a measure of similarity between two non-zero vectors. It is measured by the cosine of the angle between them. Lower the angle between two vectors is more the similarity between them. Following function is the cosine similarity between two data points x and y.
 
 <img src="https://latex.codecogs.com/svg.latex?cos(\pmb&space;x,\pmb&space;y)=\frac{\pmb&space;x\cdot\pmb&space;y}{||\pmb&space;x||\cdot||\pmb&space;y||}"/>
 
@@ -136,7 +138,16 @@ If we only consider the word similarity based on Cosine similarity with summing 
 
 If we only consider the word similarity based on Cosine similarity with averaging word vectors, the accuracy of predicting correct similar entities is 83.56%.
 
-The second similarity metric is the Euclidean similarity. It is a straight-line distance between two points in Euclidean space. Less the distance between two vectors is more the similarity between them.
+The second similarity metric is the Euclidean similarity. It is a straight-line distance between two points in Euclidean space. Less the distance between two vectors is more the similarity between them. Following function is the eucledian similarity between two data points x and y.
+
 <img src="https://latex.codecogs.com/svg.latex?\sqrt{\sum_{i=1}^n&space;(x_i-y_i)^2}"/>
 
-We have converted the distance to similarity by the following equation.
+We have converted the distance to similarity by the following equation.<img src="https://latex.codecogs.com/svg.latex?d(x,y)"/> is the Eucledian distance from point x to point y.
+
+<img src="https://latex.codecogs.com/svg.latex?\frac{1}{1+d(x,y)}"/>
+
+For this, we need to create the vector for each entity. The entity is a group of words. We have considered two ways to find the resultant vector of an entity. The first one is summing up all the vectors(obtained from FastText) of the words present in the entity and the second one is averaging all the vectors(obtained from FastText) of the words present in the entity.
+
+If we only consider the word similarity based on Euclidean similarity with summing up word vectors, the accuracy of predicting correct similar entities is 81.09%.
+
+If we only consider the word similarity based on Euclidean similarity with averaging word vectors, the accuracy of predicting correct similar entities is 83.5%.
