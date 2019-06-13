@@ -128,6 +128,15 @@ If we only consider the word similarity based on WMD, the accuracy of predicting
 
 The second similarity metric is the Cosine similarity. It is a measure of similarity between two non-zero vectors. It is measured by the cosine of the angle between them. Lower the angle between two vectors is more the similarity between them.
 
-For this, we need to create the vector for each entity. The entity is a group of words. We have considered two ways to find the resultant vector of an entity. The first one is summing up all the vectors(obtained from FastText) of the words present in the entity and the second one is 
-
 <img src="https://latex.codecogs.com/svg.latex?cos(\pmb&space;x,\pmb&space;y)=\frac{\pmb&space;x\cdot\pmb&space;y}{||\pmb&space;x||\cdot||\pmb&space;y||}"/>
+
+For this, we need to create the vector for each entity. The entity is a group of words. We have considered two ways to find the resultant vector of an entity. The first one is summing up all the vectors(obtained from FastText) of the words present in the entity and the second one is averaging all the vectors(obtained from FastText) of the words present in the entity.
+
+If we only consider the word similarity based on Cosine similarity with summing up word vectors, the accuracy of predicting correct similar entities is 81.09%.
+
+If we only consider the word similarity based on Cosine similarity with averaging word vectors, the accuracy of predicting correct similar entities is 83.56%.
+
+The second similarity metric is the Euclidean similarity. It is a straight-line distance between two points in Euclidean space. Less the distance between two vectors is more the similarity between them.
+<img src="https://latex.codecogs.com/svg.latex?\sqrt{\sum_{i=1}^n&space;(x_i-y_i)^2}"/>
+
+We have converted the distance to similarity by the following equation.
