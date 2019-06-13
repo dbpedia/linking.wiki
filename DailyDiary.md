@@ -21,3 +21,9 @@ The model/java POJO class created according to the Anatomy dataset. In the futur
 Using different visualizations to clean and prune the labels of classes. We have done these two steps number of times to get correct dictionary values.
 3) Use different pre-trained embedding model like Word2Vec, Infersent, FastText to convert dictionary labels to vectors.
 [FastText](https://github.com/dbpedia/linking/wiki/ProjectFlowStructure#23-the-third-part) works better compare to others.
+4) Use [Word Mover's distance algorithm](https://github.com/dbpedia/linking/wiki/ProjectFlowStructure#24-the-fourth-part) to find word similarity.
+5) Use [Cosine similarity](https://github.com/dbpedia/linking/wiki/ProjectFlowStructure#24-the-fourth-part) to find word similarity.
+6) Use [Euclidean similarity](https://github.com/dbpedia/linking/wiki/ProjectFlowStructure#24-the-fourth-part) to find word similarity.
+
+### Week-2 (Jun 10, 2019 - Jun 16, 2019)
+1) Calculate meta similarity between entities of source and target ontology.
