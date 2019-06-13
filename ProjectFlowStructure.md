@@ -116,4 +116,8 @@ The following image shows a 3D vector presentation of all words in the dictionar
 </tr><tr>
 <td>Vector representation of all words in the dictionary</td>
 </tr>
-</table>  
+</table> 
+
+<h6>2.4. The Fourth part</h6> is calculating the <b> word similarity </b>. The word similarity is the similarity score between two entities form Source and Target ontology. It only considers the entity word itself. We have only considered the vector obtained from <a href="https://github.com/facebookresearch/fastText">FastText</a> for each entity.
+
+The first similarity metric is 
