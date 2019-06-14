@@ -152,5 +152,5 @@ If we only consider the word similarity based on Euclidean similarity with summi
 
 If we only consider the word similarity based on Euclidean similarity with averaging word vectors, the accuracy of predicting correct similar entities is 83.5%.
 
-<h6>2.5. The Fifth part</h6> is calculating meta similarity. For meta similarity, we have used the Recursive neural network.
-The 
+<h6>2.5. The Fifth part</h6> is calculating meta similarity. For meta similarity, we have used the Recursive Neural Network.
+The Recursive Neural Network is an extension of a Recurrent Neural Network. In Recurrent Neural Network, only sequential input is considered but in Recursive Neural Network, tree or graph based input is considered.    
