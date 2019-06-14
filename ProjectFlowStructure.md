@@ -151,3 +151,6 @@ For this, we need to create the vector for each entity. The entity is a group of
 If we only consider the word similarity based on Euclidean similarity with summing up word vectors, the accuracy of predicting correct similar entities is 81.09%.
 
 If we only consider the word similarity based on Euclidean similarity with averaging word vectors, the accuracy of predicting correct similar entities is 83.5%.
+
+<h6>2.5. The Fifth part</h6> is calculating meta similarity. For meta similarity, we have used the Recursive neural network.
+The 
