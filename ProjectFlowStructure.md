@@ -159,12 +159,9 @@ Hochreiter (1998). Hochreiter and Schmidhuber (1997) proposed Long short term me
 The recursive neural network is a non-linear model which can learn more deeply. The main advantage of this neural network structure is the input can be of arbitrary length and there is no need to do masking or padding. Each training/testing data can be of any length.
 
 <table>
-<tr>
-<td><img src="https://github.com/dbpedia/linking/blob/master/diagrams/RecurrentNeuralNetwork.png" height="400" width="800"/></td>
-<td>Recurrent Neural Network</td>
-</tr>
-<tr>
-<td><img src="https://github.com/dbpedia/linking/blob/master/diagrams/RecursiveNeuralNetwork.png" height="400" width="800"/></td>
-<td>Recursive Neural Network</td>
+<tr><td><img src="https://github.com/dbpedia/linking/blob/master/diagrams/RecurrentNeuralNetwork.png" height="400" width="800"/></td></tr>
+<tr><td>Recurrent Neural Network</td></tr>
+<tr><td><img src="https://github.com/dbpedia/linking/blob/master/diagrams/RecursiveNeuralNetwork.png" height="400" width="800"/></td></tr>
+<tr><td>Recursive Neural Network</td></tr>
 </tr>
 </table>
