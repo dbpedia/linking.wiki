@@ -26,11 +26,11 @@ Using different visualizations to clean and prune the labels of classes. We have
 6) Use [Euclidean similarity](https://github.com/dbpedia/linking/wiki/ProjectFlowStructure#24-the-fourth-part) to find word similarity.
 
 ### Week-3 (Jun 10, 2019 - Jun 16, 2019)
-1) Calculate meta similarity between entities of source and target ontology.
-2) Read and get an overview of [Recursive Neural Network](https://github.com/dbpedia/linking/wiki/ProjectFlowStructure#25-the-fifth-part).
-3) 
-
+1) 
 
 ### Week-4 (Jun 17, 2019 - Jun 23, 2019)
+1) Calculate meta similarity between entities of source and target ontology.
+2) Read and get an overview of [Recursive Neural Network](https://github.com/dbpedia/linking/wiki/ProjectFlowStructure#25-the-fifth-part).
+3)
 
 ### Week-5 (Jun 24, 2019 - Jun 30, 2019)
