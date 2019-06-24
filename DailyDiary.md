@@ -31,11 +31,11 @@ We used FastText to convert each dictionary word to vector. Now we have vectors 
 
 
 ### Week-4 (Jun 17, 2019 - Jun 23, 2019)
-1) Read and get an overview of [Auto Encoder]
-2) Created models for dimension 300d, 256d, 224d, 192d, 160d, 128d, 96d, 64d.  
+1) Read and get an overview of [Auto Encoder](https://github.com/dbpedia/linking/wiki/ProjectFlowStructure#26-the-sixth-part).
+2) Implement AutoEncoder models for dimension 300d, 256d, 224d, 192d, 160d, 128d, 96d, 64d.  
 3) Use [Cosine similarity](https://github.com/dbpedia/linking/wiki/ProjectFlowStructure#25-the-fifth-part) to find word similarity with all possible vectors.
 4) Use [Euclidean similarity](https://github.com/dbpedia/linking/wiki/ProjectFlowStructure#25-the-fifth-part) to find word similarity with all possible vectors.
 
 ### Week-5 (Jun 24, 2019 - Jun 30, 2019)
-1) Read and get an overview of [Recursive Neural Network](https://github.com/dbpedia/linking/wiki/ProjectFlowStructure#26-the-sixth-part).
+1) Read and get an overview of [Recursive Neural Network](https://github.com/dbpedia/linking/wiki/ProjectFlowStructure#27-the-seventh-part).
 2) Created probable [wireframes](https://github.com/dbpedia/linking/wiki/WireFrames)
