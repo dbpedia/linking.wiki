@@ -118,7 +118,20 @@ The following image shows a 3D vector presentation of all words in the dictionar
 </tr>
 </table> 
 
-<h6>2.4. The Fourth part</h6> is calculating the <b> word similarity </b>. The word similarity is the similarity score between two entities form Source and Target ontology. It only considers the entity word itself. We have only considered the vector obtained from <a href="https://github.com/facebookresearch/fastText">FastText</a> for each entity.
+<h6>2.4. The Fourth part</h6> is converting the entity to vector form. For this, we have considered two ways to get Entity vectors.
+The first one is, summing up all the word vectors in an entity. E.g The vector of "Olfactory Nerve" entity is the sum of the vector of the word "Olfactory" and the vector of the word "Nerve".
+
+The second one is, averaging up all the word vectors in an entity. E.g The vector of "Olfactory Nerve" entity is the average of the vector of the word "Olfactory" and the vector of the word "Nerve".
+
+We have checked that the mean vector represents gives the best result.
+
+<table>
+<tr><td><img src="https://github.com/dbpedia/linking/blob/master/diagrams/Entity_Word_projector.png" height="400" width="800"/></td></tr>
+<tr><td>Mean Vector representation of all Entities</td></tr>
+</tr>
+</table>
+
+<h6>2.5. The Fifth part</h6> is calculating the <b> word similarity </b>. The word similarity is the similarity score between two entities form Source and Target ontology. It only considers the entity word itself. We have only considered the vector obtained from <a href="https://github.com/facebookresearch/fastText">FastText</a> for each entity.
 
 The first similarity metric is <b>Word Mover’s Distance i.e. WMD</b>. It was proposed as a distance function between text documents. It uses normalized Bag of Words and Word Embeddings (e.g., word2vec) to calculate the distance between documents. It measures the dissimilarity between two text documents as the minimum amount of distance that the embedded words of one document need to "travel" to reach the embedded words of another document.
 
@@ -152,7 +165,6 @@ If we only consider the word similarity based on Euclidean similarity with summi
 
 If we only consider the word similarity based on Euclidean similarity with averaging word vectors, the accuracy of predicting correct similar entities is 83.5%.
 
-<h6>2.5. The Fifth part</h6> is 
 
 <h6>2.6. The Sixth part</h6> is calculating meta similarity. For meta similarity, we have used the Recursive Neural Network.
 The Recursive Neural Network is an extension of a Recurrent Neural Network. In Recurrent Neural Network, only sequential input is considered but in Recursive Neural Network, tree or graph based input is considered. The problem with Recurrent Neural Network is sequential input can grow long and during backpropagation, the early words will have very less or no impact on the output. This is known as  the vanishing gradient problem
