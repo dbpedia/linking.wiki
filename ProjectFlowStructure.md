@@ -152,7 +152,9 @@ If we only consider the word similarity based on Euclidean similarity with summi
 
 If we only consider the word similarity based on Euclidean similarity with averaging word vectors, the accuracy of predicting correct similar entities is 83.5%.
 
-<h6>2.5. The Fifth part</h6> is calculating meta similarity. For meta similarity, we have used the Recursive Neural Network.
+<h6>2.5. The Fifth part</h6> is 
+
+<h6>2.6. The Sixth part</h6> is calculating meta similarity. For meta similarity, we have used the Recursive Neural Network.
 The Recursive Neural Network is an extension of a Recurrent Neural Network. In Recurrent Neural Network, only sequential input is considered but in Recursive Neural Network, tree or graph based input is considered. The problem with Recurrent Neural Network is sequential input can grow long and during backpropagation, the early words will have very less or no impact on the output. This is known as  the vanishing gradient problem
 Hochreiter (1998). Hochreiter and Schmidhuber (1997) proposed Long short term memory i.e. LSTM as Recurrent Neural Network which can remember long sequences.
 
