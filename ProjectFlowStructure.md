@@ -165,7 +165,14 @@ If we only consider the word similarity based on Euclidean similarity with summi
 
 If we only consider the word similarity based on Euclidean similarity with averaging word vectors, the accuracy of predicting correct similar entities is 83.5%.
 
-<h6>2.6. The Sixth part</h6> is dimensionality reduction using AutoEncoder. 
+<h6>2.6. The Sixth part</h6> is dimensionality reduction using AutoEncoder. The AutoEncoder is a kind of neural network that can compress the input into a latent-space representation. It has two parts, the first one is Encoder which is responsible for compressing the input into a latent-space representation and the second part is Decoder which is responsible for reconstructing the input from the latent space representation.
+
+We have designed AutoEncoder to compress 300d(FastText vector) to low dimensions eg 256d, 224d, 192d, 160d, 128d, 96d, 64d.
+
+<table>
+<tr><td><img src="https://github.com/dbpedia/linking/blob/master/diagrams/https://github.com/dbpedia/linking/blob/master/diagrams/AutoEncoder.png" height="400" width="800"/></td></tr>
+<tr><td>AutoEncoder Neural Network</td></tr>
+</table>
 
 <h6>2.7. The Seventh part</h6> is calculating meta similarity. For meta similarity, we have used the Recursive Neural Network.
 The Recursive Neural Network is an extension of a Recurrent Neural Network. In Recurrent Neural Network, only sequential input is considered but in Recursive Neural Network, tree or graph based input is considered. The problem with Recurrent Neural Network is sequential input can grow long and during backpropagation, the early words will have very less or no impact on the output. This is known as  the vanishing gradient problem
