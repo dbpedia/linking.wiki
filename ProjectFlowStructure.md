@@ -187,3 +187,29 @@ The recursive neural network is a non-linear model which can learn more deeply. 
 <tr><td>Recursive Neural Network</td></tr>
 </tr>
 </table>
+
+Before, proceeding to Create a neural network model for calculating meta similarity, we need to consider the following points. <br>
+-- The first one is we have unlabelled data, so the training of the model should be unsupervised.<br>
+-- The second one is it is a regression problem.<br>
+-- The third one is dividing the data into train, validation data set will not help. So we will use the entire source ontology data as train data.<br>
+-- The fourth one is we will use the entire target ontology data as test data.<br>
+-- The evaluation of the accuracy depends on domain experts opinion.  <br>
+
+Let's first discuss the training part.
+Let us consider, the following is a training source ontology data.
+
+Here the concept/class is "h1". "h1" has meta information "parent class", "child class", "equivalent class", "disjoint class" and "restriction class". The parent classes of "h1" are p_1, .. , p_m. The child classes of "h1" are c_1, .. , c_n. The equivalent class of "h1" is "e_1". The disjoint class of "h1" is "d_1". There are two types of restriction of "h1". The first one is "r`" and the other one is "r``". For example, in anatomy data set, each data has two types of restrictions "part of" and "ObsoleteProperty". The "r`" type restrictions of "h1" are r`_1, .., r`_s. The "r``" type restrictions of "h1" are r``_1, .., r``_t.
+
+<table>
+<tr><td><img src="https://github.com/dbpedia/linking/blob/master/diagrams/train_eg_1.png" height="400" width="800"/></td></tr>
+<tr><td>Train Data example</td></tr>
+</tr>
+</table>
+
+Our probable Tree Network architecture for calculating meta similarity is as follows.
+
+<table>
+<tr><td><img src="https://github.com/dbpedia/linking/blob/master/diagrams/ms_tree_network.png" height="400" width="800"/></td></tr>
+<tr><td>Probable Meta Similarity Tree Network</td></tr>
+</tr>
+</table>
