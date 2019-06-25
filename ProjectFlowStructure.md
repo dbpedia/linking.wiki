@@ -170,7 +170,7 @@ If we only consider the word similarity based on Euclidean similarity with avera
 We have designed AutoEncoder to compress 300d(FastText vector) to low dimensions eg 256d, 224d, 192d, 160d, 128d, 96d, 64d.
 
 <table>
-<tr><td><img src="https://github.com/dbpedia/linking/blob/master/diagrams/https://github.com/dbpedia/linking/blob/master/diagrams/AutoEncoder.png" height="400" width="800"/></td></tr>
+<tr><td><img src="https://github.com/dbpedia/linking/blob/master/diagrams/AutoEncoder.png" height="400" width="800"/></td></tr>
 <tr><td>AutoEncoder Neural Network</td></tr>
 </table>
 
