@@ -27,4 +27,6 @@ e) Now Add the project and run.
 
 
 ### 2.3) Python part setup
-
+This part is not integrated with UI.
+For Python part, run as simple python program.
+python3 <file-name>
