@@ -11,6 +11,7 @@
    1.  Maven (m2 eclipse) 
    1.  OWL API (https://github.com/owlcs/owlapi) 
    1.  Apache Jena (https://jena.apache.org/) 
+   1.  Apache Tomcat (https://tomcat.apache.org) (version 8.0.30 or newer)
 
 2. Data Manipulation 
     1. Python 3.6.5 
