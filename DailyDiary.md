@@ -39,3 +39,5 @@ We used FastText to convert each dictionary word to vector. Now we have vectors 
 ### Week-5 (Jun 24, 2019 - Jun 30, 2019)
 1) Read and get an overview of [Recursive Neural Network](https://github.com/dbpedia/linking/wiki/ProjectFlowStructure#27-the-seventh-part).
 2) Created probable [wireframes](https://github.com/dbpedia/linking/wiki/WireFrames)
+
+### Week-6 (July 1, 2019 - July 7, 2019)
