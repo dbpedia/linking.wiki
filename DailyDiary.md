@@ -41,6 +41,13 @@ We used FastText to convert each dictionary word to vector. Now we have vectors 
 2) Created probable [wireframes](https://github.com/dbpedia/linking/wiki/WireFrames)
 
 ### Week-6 (July 1, 2019 - July 7, 2019)
+1) Created three different components. a) UI, b) java, c) python.
+2) In UI we have used angular CLI.
+3) Implemented bootstrap, routing, component, rest web service in UI.
+4) Implemented jax-rs web service in Java component.
+5) Implemented Flask web service in python component.
+6) Implemented CORS between web services.
+7) Implemented component to convert file to Base64.
 
 ### Week-7 (July 8, 2019 - July 14, 2019)
 1) Check ANN model by CIDER-CL(OAEI previous participant). They used the reference file to label the training data and make the network training supervised. As our approach is unsupervised the same process will not be useful.
