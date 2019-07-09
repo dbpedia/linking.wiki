@@ -41,3 +41,6 @@ We used FastText to convert each dictionary word to vector. Now we have vectors 
 2) Created probable [wireframes](https://github.com/dbpedia/linking/wiki/WireFrames)
 
 ### Week-6 (July 1, 2019 - July 7, 2019)
+
+### Week-7 (July 8, 2019 - July 14, 2019)
+1) Check ANN model by CIDER-CL(OAEI previous participant). They used the reference file to label the training data and make the network training supervised. As our approach is unsupervised the same process will not be useful.
