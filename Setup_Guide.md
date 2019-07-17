@@ -44,6 +44,19 @@ chmod +x ontobuilt.sh
       http://localhost:80
     ```
 
+* If you have cloned the git repository and working on the same folder structure then use the following commands.
+   * Build and deploy in the docker container.
+     ```
+       ./ontobuilt.sh prod start
+     ```
+   * Stop images in the docker container.
+     ```
+       ./ontobuilt.sh prod stop
+     ```
+   * Remove images in the docker container.
+     ```
+       ./ontobuilt.sh prod del
+     ```
 
 ***
 
