@@ -41,7 +41,7 @@ chmod +x ontobuilt.sh
     ```     
    * For UI, use this link. If UI is up and running then it will show render the **OntoSimilarity home page**.
     ```
-      http://localhost:8080/OntoSimilarity/ontorestservice/ontojava/testtask
+      http://localhost:80
     ```
 
 
