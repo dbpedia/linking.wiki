@@ -4,6 +4,9 @@
  For example, 2 NVIDIA TESLA K80 (or similar) with space 100GB. 
 1. Google Colab (https://colab.research.google.com/notebooks/welcome.ipynb#recent=true) 
 
+## Installation Tool:
+1. Docker (Docker community Version 2.0.0.3)
+
 ## Software: 
 1. Ontology (source ontology and target ontology) parsing
    1. Eclipse (version Mars or any newer release) 
