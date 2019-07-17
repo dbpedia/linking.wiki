@@ -3,7 +3,7 @@ We have two types Setup.<br>
 2) Docker Setup <br>
 3) Source Code Setup <br>
 
-Before setup check the software details mentioned in [Configuration] (https://github.com/dbpedia/linking/wiki/Configuration)
+Before setup check the software details mentioned in [Configuration](https://github.com/dbpedia/linking/wiki/Configuration)
 
 ***
 
