@@ -20,14 +20,14 @@ chmod +x ontobuilt.sh
 ```
 ./ontobuilt.sh <environment> <activity>
 ```
-* The <environment> can be following
+* The &lt;environment&gt; can be following
    * dev --> This is for development, it will execute "docker-compose-dev.yml".
    * test --> This is for test, it will execute "docker-compose-test.yml".
    * prod --> This is for production, it will execute "docker-compose-prod.yml".
 
-* The <activity> can be following
-   * build --> This will build the entire project in the docker container.
-   * down --> This will remove the project from the docker container".
+* The &lt;activity&gt; can be following
+   * start --> This will build the entire project in the docker container.
+   * stop --> This will remove the project from the docker container".
    * del --> This will remove the built images from the docker container permanently.
 
 * To check if every service is running
