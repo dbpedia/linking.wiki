@@ -30,20 +30,6 @@ chmod +x ontobuilt.sh
    * stop --> This will remove the project from the docker container".
    * del --> This will remove the built images from the docker container permanently.
 
-* To check if every service is running
-   * For Python WebService, use this link. If python web service is up and running then it will show the message **"Ontosim : python web service is working!"**
-    ```
-      http://localhost:5000/OntoSimPyMain/ontorestservice/ontopy/testtask
-    ```
-   * For Java WebService, use this link. If java web service is up and running then it will show the message **"Ontosim : java web service is working!"**
-    ```
-      http://localhost:8080/OntoSimilarity/ontorestservice/ontojava/testtask
-    ```     
-   * For UI, use this link. If UI is up and running then it will show render the **OntoSimilarity home page**.
-    ```
-      http://localhost:80
-    ```
-
 * If you have cloned the git repository and working on the same folder structure then use the following commands.
    * Build and deploy in the docker container.
      ```
@@ -57,6 +43,20 @@ chmod +x ontobuilt.sh
      ```
        ./ontobuilt.sh prod del
      ```
+
+* To check if every service is running
+   * For Python WebService, use this link. If python web service is up and running then it will show the message **"Ontosim : python web service is working!"**
+    ```
+      http://localhost:5000/OntoSimPyMain/ontorestservice/ontopy/testtask
+    ```
+   * For Java WebService, use this link. If java web service is up and running then it will show the message **"Ontosim : java web service is working!"**
+    ```
+      http://localhost:8080/OntoSimilarity/ontorestservice/ontojava/testtask
+    ```     
+   * For UI, use this link. If UI is up and running then it will show render the **OntoSimilarity home page**.
+    ```
+      http://localhost:80
+    ```
 
 ***
 
