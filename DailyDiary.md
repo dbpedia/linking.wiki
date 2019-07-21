@@ -51,3 +51,16 @@ We used FastText to convert each dictionary word to vector. Now we have vectors 
 
 ### Week-7 (July 8, 2019 - July 14, 2019)
 1) Check ANN model by CIDER-CL(OAEI previous participant). They used the reference file to label the training data and make the network training supervised. As our approach is unsupervised the same process will not be useful.
+2) Created python web service.
+3) Created java web service.
+4) Created UI Angular web client.
+
+### Week-8 (July 15, 2019 - July 21, 2019)
+1) Started working on python docker.
+2) Started working on java docker.
+3) Started working on angular docker.
+4) Started working on CORS related issues.
+5) Combine dockers using docker-compose.
+
+### Week-9 (July 22, 2019 - July 28, 2019)
+1) 
