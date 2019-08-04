@@ -63,4 +63,9 @@ We used FastText to convert each dictionary word to vector. Now we have vectors 
 5) Combine dockers using docker-compose.
 
 ### Week-9 (July 22, 2019 - July 28, 2019)
-1) 
+1) Worked on a new data set. [Large Bio Med](http://www.cs.ox.ac.uk/isg/projects/SEALS/oaei/)
+2) Rewrite JAVA and Python code for complex structure in the ontology.
+3) Rewrite JAVA and Python code to handle large ontology.
+
+### Week-10 (July 29, 2019 - Aug 4, 2019)
+1) Update Docker to run the entire process.
