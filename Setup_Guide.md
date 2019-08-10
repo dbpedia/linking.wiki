@@ -40,25 +40,31 @@ chmod +x ontobuilt.sh
        **Do you want to build[Y/N] ?**
      ```
        _(If you want to build from scratch then write Y/y or write N/n)_
-    ```
-    
        _(Then it will ask )_
+       ```
        **Do you want to copy FastText pre-trained model[Y/N]**
+       ```
        _(If you want to copy the fasttext model to docker image then write y otherwise n. For the first time it should be y)_
        _(Then it will ask )_
+       ```
        **Please Enter FastText pretrained model**
+       ```
        _(Here copy the entire path of downloaded fasttext wiki.en.bin. e.g. /Users/abc/fasttext/wiki.en.bin_
 _)_
        _(Then it will ask )_
+       ```
        **Do you want to copy OntoModel pretrained model[Y/N]**
+       ```
        _(If you want to copy the onto-connect model to docker image then write y otherwise n. For the first time it should be y)_
        _(Then it will ask )_
+       ```
        ** Please Enter OntoModel pretrained model**
+       ```
        _(Here copy the entire path of downloaded onto-connect model. e.g. /Users/abc/onto-model/model_300_mean_final.pt)_
 
 Now it will download and configure all the necessary files and packages by itself.
 
-     ```
+
    * Stop images in the docker container.
      ```
        ./ontobuilt.sh prod stop
