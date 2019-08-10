@@ -11,6 +11,7 @@ Before setup check the software details mentioned in [Configuration](https://git
 * This is the easiest way to set up the entire code(UI, Java, Python).
 * For this, we need [Docker](https://github.com/dbpedia/linking/wiki/Configuration#installation-tool) software tool.
 * First step is to clone the [dbpedia/linking](https://github.com/dbpedia/linking) to a local system.
+* First download two pre-trained models. The first one is pre-trained (FastText model-English: bin+text, text-wiki.en.bin)[https://fasttext.cc/docs/en/pretrained-vectors.html] and the second one is OntoConnect-Model. 
 * There should be a bash script file named "ontobuilt.sh".
 * Give permission to the script.
 ```
@@ -22,7 +23,6 @@ chmod +x ontobuilt.sh
 ```
 * The &lt;environment&gt; can be following
    * dev --> This is for development, it will execute "docker-compose-dev.yml".
-   * test --> This is for test, it will execute "docker-compose-test.yml".
    * prod --> This is for production, it will execute "docker-compose-prod.yml".
 
 * The &lt;activity&gt; can be following
@@ -34,6 +34,24 @@ chmod +x ontobuilt.sh
    * Build and deploy in the docker container.
      ```
        ./ontobuilt.sh prod start
+       _(Then it will ask )_
+       **Do you want to build[Y/N] ?**
+       _(If you want to build from scratch then write Y/y or write N/n)_
+       _(Then it will ask )_
+       **Do you want to copy FastText pre-trained model[Y/N]**
+       _(If you want to copy the fasttext model to docker image then write y otherwise n. For the first time it should be y)_
+       _(Then it will ask )_
+       **Please Enter FastText pretrained model**
+       _(Here copy the entire path of downloaded fasttext wiki.en.bin. e.g. /Users/abc/fasttext/wiki.en.bin_
+_)_
+       _(Then it will ask )_
+       **Do you want to copy OntoModel pretrained model[Y/N]**
+       _(If you want to copy the onto-connect model to docker image then write y otherwise n. For the first time it should be y)_
+       _(Then it will ask )_
+       ** Please Enter OntoModel pretrained model**
+       _(Here copy the entire path of downloaded onto-connect model. e.g. /Users/abc/onto-model/model_300_mean_final.pt)_
+
+Now it will download and configure all the necessary files and packages by itself.
      ```
    * Stop images in the docker container.
      ```
@@ -81,7 +99,7 @@ docker run -d -p 8080:8080 ontosim-java:v1
 * Then run these two commands.
 ```
 docker build -f Dockerfile -t ontosim-py:v1 .
-docker run -d -p 5000:500- ontosim-py:v1
+docker run -d -p 5000:5000 ontosim-py:v1
 ```
 
 * To check if every service is running
