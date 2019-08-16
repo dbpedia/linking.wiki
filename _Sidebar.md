@@ -7,7 +7,7 @@
 
 **Getting Started**
 * [Introduction]()
-* [Previous Work]()
+* [Previous Work](https://github.com/dbpedia/linking/wiki/PrevWork)
 
 **Data set**
 * [Data](https://github.com/dbpedia/linking/wiki/DataSet)
