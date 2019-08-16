@@ -50,13 +50,13 @@ Apart from main java components, utility files are used for different purposes. 
   * e. Change abbreviation to full form. (specific to Anatomy Data set)<br>
 This file will be different for different data-sets. <br>
 
-<h6>2.2. The second part</h6> is creating a dictionary from the labels of each class, object property, and relation. The dictionary contains the unique number of words in both source and target ontology.
+* 3.5. The fourth file is "CreateDictionary.py" which is responsible for creating a dictionary from the labels of each class, object property, and relation. The dictionary contains a unique number of words in both source and target ontology.
 **The Anatomy data set contains unique 2121 words.**
 
 For example in Anatomy Data set,
 `http://human.owl#NCI_C32308(Choroid_Plexus_of_the_Fourth_Ventricle)` is an entity from human ontology. In the dictionary `"Choroid", "plexus", "fourth", and "ventricle"` will be added.
 
-We have used different visualizations to find the frequency of the words and helped to identify the `stop words`, `word abbreviation` etc.
+* 3.6. We have used different visualizations to find the frequency of the words and helped to identify the `stop words`, `word abbreviation` etc.
 
 <table>
 <tr>
