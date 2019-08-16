@@ -15,11 +15,14 @@
 **Project Setup**
 * [Configuration](https://github.com/dbpedia/linking/wiki/Configuration)
 * [Setup Guide](https://github.com/dbpedia/linking/wiki/Setup_Guide)
-* [Project Structure & Flow](https://github.com/dbpedia/linking/wiki/ProjectFlowStructure)
+* [Project Structure](https://github.com/dbpedia/linking/wiki/ProjectStructure)
+* [Project Flow](https://github.com/dbpedia/linking/wiki/ProjectFlow)
 
 **Project Documentation**
 * [Wireframes(current)](https://github.com/dbpedia/linking/wiki/WireFrames)
 * [Wireframes(probable)](https://github.com/dbpedia/linking/wiki/WireFrames(Probable))
+
+**Result**
 
 **Bibliography**
 * [Research Paper](https://github.com/dbpedia/linking/wiki/Research-Papers)
