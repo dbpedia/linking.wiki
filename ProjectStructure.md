@@ -158,17 +158,9 @@ We have converted the distance to similarity by the following equation.<img src=
 
 <img src="https://latex.codecogs.com/svg.latex?\frac{1}{1+d(x,y)}"/>
 
-<table>
-<tr>
-<td>WMD</td><td colspan="2">COSINE</td><td colspan="2">EUCLIDEAN</td>
-</tr>
-<tr>
-<td></td><td>SUM</td><td>MEAN</td><td>SUM</td><td>MEAN</td>
-</tr>
-<tr>
-<td>83.23%</td><td>81.09%</td><td>83.56%</td><td>81.09%</td><td>83.5%</td>
-</tr>
-</table>
+
+Before moving to the calculate meta similarity, We need to populate the train data and create onto-connect model.
+* 3.13. 
 
 <h6>2.7. The Seventh part</h6> is calculating meta similarity. For meta similarity, we have used the Recursive Neural Network.
 The Recursive Neural Network is an extension of a Recurrent Neural Network. In Recurrent Neural Network, only sequential input is considered but in Recursive Neural Network, tree or graph based input is considered. The problem with Recurrent Neural Network is sequential input can grow long and during backpropagation, the early words will have very less or no impact on the output. This is known as  the vanishing gradient problem
