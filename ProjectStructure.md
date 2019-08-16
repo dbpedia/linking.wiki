@@ -5,7 +5,14 @@ The project is divided into three parts.
 
 **1. UI Component**
 ***
-<h6>1.1.
+* 1.1. OntoConnect is a single page web application, which consists of functionality to upload source and target ontology and submit the ontology matching task.
+
+<table>
+<tr><td> OntoConnect-(Home page)</td></tr>
+<tr><td>
+<img src="https://github.com/dbpedia/linking/blob/master/diagrams/wireframes/f_p1.png" height="400" width="800"/>
+</td></tr>
+</table>
 
 
 **2. Java Component**
