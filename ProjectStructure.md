@@ -56,7 +56,7 @@ This file will be different for different data-sets. <br>
 For example in Anatomy Data set,
 `http://human.owl#NCI_C32308(Choroid_Plexus_of_the_Fourth_Ventricle)` is an entity from human ontology. In the dictionary `"Choroid", "plexus", "fourth", and "ventricle"` will be added.
 
-* 3.6. PYTHON UTILITY FILE - (dictionary words)
+* 3.6. **PYTHON UTILITY FILE - (dictionary words)**
 We have used different visualizations to find the frequency of the words and helped to identify the `stop words`, `word abbreviation` etc.
 
 "DictUtil.py" is responsible for creating two visualizations, the first one is a line graph for the frequency of each unique words. The second one is the word-cloud.
@@ -81,7 +81,10 @@ We have used different visualizations to find the frequency of the words and hel
 </tr>
 </table>
 
-<h6>2.3. The Third part</h6> is converting each dictionary word to vector form. For this, we have used a pre-trained embedding model named <a href="https://github.com/facebookresearch/fastText">FastText</a>. It will generate 300D vector for each word.
+* 3.7. The fifth file is "DictionaryToVector.py" which is responsible for converting each dictionary word to vector form. For this, we have used a pre-trained embedding model named <a href="https://github.com/facebookresearch/fastText">FastText</a>. It will generate 300D vector for each word.
+
+* 3.8. **PYTHON UTILITY FILE - (dictionary vectors)**
+"DictVecUtil.py" is responsible for two visualizations, the first one is histogram and the second one is 3d vector representation.
 
 The following image shows the vector value distribution of all words in the dictionary.
 
@@ -95,8 +98,8 @@ The following image shows the vector value distribution of all words in the dict
 </tr>
 </table>
 
-The following image shows a 3D vector presentation of all words in the dictionary. The following image shows the "stomach" word and it's top 10 nearby words.
 
+The following image shows a 3D vector presentation of all words in the dictionary. The following image shows the "stomach" word and it's top 10 nearby words.
 
 <table>
 <tr>
@@ -108,11 +111,14 @@ The following image shows a 3D vector presentation of all words in the dictionar
 </tr>
 </table> 
 
-<h6>2.4. The Fourth part</h6> is converting the entity to vector form. For this, we have considered two ways to get Entity vectors.
+* 3.9. The sixth file is "EntityToVector.py" which is responsible for converting the entity to vector form. For this, we have considered two ways to get Entity vectors.
+
 The first one is, summing up all the word vectors in an entity. E.g The vector of "Olfactory Nerve" entity is the sum of the vector of the word "Olfactory" and the vector of the word "Nerve".
 
 The second one is, averaging up all the word vectors in an entity. E.g The vector of "Olfactory Nerve" entity is the average of the vector of the word "Olfactory" and the vector of the word "Nerve".
 
+* 3.10. **PYTHON UTILITY FILE - (entity vectors)**
+"EntityVecUtil.py" is responsible for two visualizations, the first one is histogram and the second one is 3d vector representation.
 We have checked that the mean vector represents gives the best result.
 
 <table>
@@ -121,7 +127,19 @@ We have checked that the mean vector represents gives the best result.
 </tr>
 </table>
 
-<h6>2.5. The Fifth part</h6> is calculating the <b> word similarity </b>. The word similarity is the similarity score between two entities form Source and Target ontology. It only considers the entity word itself. We have only considered the vector obtained from <a href="https://github.com/facebookresearch/fastText">FastText</a> for each entity.
+* 3.11. The seventh file is "EntityVecModify.py" is used to modify the range of the entity vector. The selected range is 0-1 which can be used later in the recursive neural network. We have used sklearn normalization for 300d vectors.<br>
+
+This file is also responsible for entity vector dimensionality change. We have used AutoEncoder. The AutoEncoder is a kind of neural network that can compress the input into a latent-space representation. It has two parts, the first one is Encoder which is responsible for compressing the input into a latent-space representation and the second part is Decoder which is responsible for reconstructing the input from the latent space representation.
+
+We have designed AutoEncoder to compress 300d(FastText vector) to low dimensions eg 256d, 224d, 192d, 160d, 128d, 96d, 64d.
+
+<table>
+<tr><td><img src="https://github.com/dbpedia/linking/blob/master/diagrams/AutoEncoder.png" height="400" width="800"/></td></tr>
+<tr><td>AutoEncoder Neural Network</td></tr>
+</table>
+
+
+* 3.12. The Fifth part</h6> is calculating the <b> word similarity </b>. The word similarity is the similarity score between two entities form Source and Target ontology. It only considers the entity word itself. We have only considered the vector obtained from <a href="https://github.com/facebookresearch/fastText">FastText</a> for each entity.
 
 The first similarity metric is <b>Word Mover’s Distance i.e. WMD</b>. It was proposed as a distance function between text documents. It uses normalized Bag of Words and Word Embeddings (e.g., word2vec) to calculate the distance between documents. It measures the dissimilarity between two text documents as the minimum amount of distance that the embedded words of one document need to "travel" to reach the embedded words of another document.
 
@@ -154,15 +172,6 @@ For this, we need to create the vector for each entity. The entity is a group of
 If we only consider the word similarity based on Euclidean similarity with summing up word vectors, the accuracy of predicting correct similar entities is 81.09%.
 
 If we only consider the word similarity based on Euclidean similarity with averaging word vectors, the accuracy of predicting correct similar entities is 83.5%.
-
-<h6>2.6. The Sixth part</h6> is dimensionality reduction using AutoEncoder. The AutoEncoder is a kind of neural network that can compress the input into a latent-space representation. It has two parts, the first one is Encoder which is responsible for compressing the input into a latent-space representation and the second part is Decoder which is responsible for reconstructing the input from the latent space representation.
-
-We have designed AutoEncoder to compress 300d(FastText vector) to low dimensions eg 256d, 224d, 192d, 160d, 128d, 96d, 64d.
-
-<table>
-<tr><td><img src="https://github.com/dbpedia/linking/blob/master/diagrams/AutoEncoder.png" height="400" width="800"/></td></tr>
-<tr><td>AutoEncoder Neural Network</td></tr>
-</table>
 
 <h6>2.7. The Seventh part</h6> is calculating meta similarity. For meta similarity, we have used the Recursive Neural Network.
 The Recursive Neural Network is an extension of a Recurrent Neural Network. In Recurrent Neural Network, only sequential input is considered but in Recursive Neural Network, tree or graph based input is considered. The problem with Recurrent Neural Network is sequential input can grow long and during backpropagation, the early words will have very less or no impact on the output. This is known as  the vanishing gradient problem
