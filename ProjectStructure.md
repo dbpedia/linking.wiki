@@ -10,11 +10,11 @@ The project is divided into three parts.
 
 **2. Java Component**
 ***
-2.1. Java Component is exposed as web-service.
-2.2. The entrance file of the java component is "com.ontosim.service.OntoSimService".
-2.3. The Java Component is responsible for a number of tasks.
-2.4. It first takes two inputs i.e. source and target ontology.
-2.5. It uses <a href="https://github.com/owlcs/owlapi/">OWL API</a> and <a href="http://www.hermit-reasoner.com/java.html">HermiT Reasoner</a> to extract information need to be captured which can be used later in the similarity process.
+2.1. Java Component is exposed as web-service. <br>
+2.2. The entrance file of the java component is "com.ontosim.service.OntoSimService". <br>
+2.3. The Java Component is responsible for a number of tasks. <br>
+2.4. It first takes two inputs i.e. source and target ontology. <br>
+2.5. It uses <a href="https://github.com/owlcs/owlapi/">OWL API</a> and <a href="http://www.hermit-reasoner.com/java.html">HermiT Reasoner</a> to extract information need to be captured which can be used later in the similarity process. <br>
 For the linking process, we have considered the following information of a class. <br> 
   a. Label of the class. <br>
   b. IRI of the class. <br>
@@ -23,7 +23,7 @@ For the linking process, we have considered the following information of a class
   e. Equivalent classes of the class. <br>
   f. Disjoint classes of the class. <br>
   g. Restriction (such as "part of") <br>
-2.6. All the information are written to into JSON format.
+2.6. All the information are written to into JSON format. <br>
 2.7. **JAVA UNIT TEST FILE** <br>
 "com.ontosim.OntoSimTest"
 
