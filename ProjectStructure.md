@@ -10,7 +10,7 @@ The project is divided into three parts.
 
 **2. Java Component**
 ***
- 2.1. Java Component is exposed as web-service. <br>
+> 2.1. Java Component is exposed as web-service. <br>
  2.2. The entrance file of the java component is "com.ontosim.service.OntoSimService". <br>
  2.3. The Java Component is responsible for a number of tasks. <br>
  2.4. It first takes two inputs i.e. source and target ontology. <br>
@@ -25,10 +25,10 @@ For the linking process, we have considered the following information of a class
     g. Restriction (such as "part of") <br>
  2.6. All the information are written to into JSON format. <br>
  2.7. **JAVA UNIT TEST FILE** <br>
-   2.7.1. "com.ontosim.OntoSimTest" is responsible for all the unit test cases.
+   2.7.1. "com.ontosim.OntoSimTest" is responsible for all the unit test cases. <br> 
  2.8. **JAVA UTILITY FILE** <br>
-Apart from main java components, utility files are used for different purposes.
-   2.8.1. "com.ontosim.OntoReferenceParser" is used to parse the reference file provided in OAEI different tracks.
+Apart from main java components, utility files are used for different purposes. <br> 
+   2.8.1. "com.ontosim.OntoReferenceParser" is used to parse the reference file provided in OAEI different tracks. <br> 
 
 **2. Python Component**
 ***
