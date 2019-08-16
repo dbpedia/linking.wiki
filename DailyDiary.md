@@ -69,3 +69,15 @@ We used FastText to convert each dictionary word to vector. Now we have vectors 
 
 ### Week-10 (July 29, 2019 - Aug 4, 2019)
 1) Update Docker to run the entire process.
+
+### Week-11 (Aug 5, 2019 - Aug 11, 2019)
+1) Added unit test case for Java, Python.
+2) Update Docker process.
+3) Create shell script to automate the configuration process.
+4) Added UI validation
+5) Handle Exception and custom exception in UI service, Java Service, Python service.
+
+### Week-12 (Aug 12, 2019 - Aug 18, 2019)
+1) Update docker.
+2) Finalize project.
+3) Finish documentation
