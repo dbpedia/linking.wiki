@@ -119,7 +119,7 @@ The second one is, averaging up all the word vectors in an entity. E.g The vecto
 
 * 3.10. **PYTHON UTILITY FILE - (entity vectors)**
 "EntityVecUtil.py" is responsible for two visualizations, the first one is histogram and the second one is 3d vector representation.
-We have checked that the mean vector represents gives the best result.
+We have checked that the mean vector represents gives the best result. Please check the word similarity result.
 
 <table>
 <tr><td><img src="https://github.com/dbpedia/linking/blob/master/diagrams/Entity_Word_projector.png" height="400" width="800"/></td></tr>
@@ -157,6 +157,18 @@ The **third similarity metric** is the <b>Euclidean similarity</b>. It is a stra
 We have converted the distance to similarity by the following equation.<img src="https://latex.codecogs.com/svg.latex?d(x,y)"/> is the Euclidean distance from point x to point y.
 
 <img src="https://latex.codecogs.com/svg.latex?\frac{1}{1+d(x,y)}"/>
+
+<table>
+<tr>
+<td>WMD</td><td colspan="2">COSINE</td><td colspan="2">EUCLIDEAN</td>
+</tr>
+<tr>
+<td></td><td>SUM</td><td>MEAN</td><td>SUM</td><td>MEAN</td>
+</tr>
+<tr>
+<td>83.23%</td><td>81.09%</td><td>83.56%</td><td>81.09%</td><td>83.5%</td>
+</tr>
+</table>
 
 <h6>2.7. The Seventh part</h6> is calculating meta similarity. For meta similarity, we have used the Recursive Neural Network.
 The Recursive Neural Network is an extension of a Recurrent Neural Network. In Recurrent Neural Network, only sequential input is considered but in Recursive Neural Network, tree or graph based input is considered. The problem with Recurrent Neural Network is sequential input can grow long and during backpropagation, the early words will have very less or no impact on the output. This is known as  the vanishing gradient problem
