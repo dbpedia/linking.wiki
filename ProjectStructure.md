@@ -30,15 +30,18 @@ For the linking process, we have considered the following information of a class
 Apart from main java components, utility files are used for different purposes. <br> 
    * 2.8.1. "com.ontosim.OntoReferenceParser" is used to parse the reference file provided in OAEI different tracks. <br> 
 
-**2. Python Component**
+**3. Python Component**
 ***
-
-<h6>2.1. The First part</h6> is modifying labels for each class/concept, object property, and relation. We have used the following techniques. <br>
-  a. Remove special characters like "'", "_", "-", "/", "(", ")", "," <br>
-  b. Remove stop words like "of","the","system","a","all","at","or", "and", "to", "with". <br>
-  c. Use lemmatization (https://www.nltk.org) <br>
-  d. Change roman letters to numeric. <br>
-  e. Change abbreviation to full form. (specific to Anatomy Data set)<br>
+* 3.1. Python Component is exposed as web-service. <br>
+* 3.2. The first file is "OntoSimPyMain.py" which is entrance file for python web-service.
+* 3.3. The second file is "SaveIntData.py" which receives input json files from java web-service.
+* 3.4. The third file is "ModifyLabel.py" is responsible for modifying labels for each class/concept, object property, and relation. We have used the following techniques. <br>
+  * a. Remove special characters like "'", "_", "-", "/", "(", ")", "," <br>
+  * b. Remove stop words like "of","the","system","a","all","at","or", "and", "to", "with". <br>
+  * c. Use lemmatization (https://www.nltk.org) <br>
+  * d. Change roman letters to numeric. <br>
+  * e. Change abbreviation to full form. (specific to Anatomy Data set)<br>
+This file will be different for different data-sets. <br>
 
 <h6>2.2. The second part</h6> is creating a dictionary from the labels of each class, object property, and relation. The dictionary contains the unique number of words in both source and target ontology.
 **The Anatomy data set contains unique 2121 words.**
