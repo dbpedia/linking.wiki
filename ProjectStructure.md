@@ -138,8 +138,7 @@ We have designed AutoEncoder to compress 300d(FastText vector) to low dimensions
 <tr><td>AutoEncoder Neural Network</td></tr>
 </table>
 
-
-* 3.12. The Fifth part</h6> is calculating the <b> word similarity </b>. The word similarity is the similarity score between two entities form Source and Target ontology. It only considers the entity word itself. We have only considered the vector obtained from <a href="https://github.com/facebookresearch/fastText">FastText</a> for each entity.
+* 3.12. The eighth file is "GenWordSim.py", it is used for calculating the <b> word similarity </b>. The word similarity is the similarity score between two entities form Source and Target ontology. It only considers the entity word itself. We have only considered the vector obtained from <a href="https://github.com/facebookresearch/fastText">FastText</a> for each entity.
 
 The first similarity metric is <b>Word Mover’s Distance i.e. WMD</b>. It was proposed as a distance function between text documents. It uses normalized Bag of Words and Word Embeddings (e.g., word2vec) to calculate the distance between documents. It measures the dissimilarity between two text documents as the minimum amount of distance that the embedded words of one document need to "travel" to reach the embedded words of another document.
 
@@ -159,11 +158,11 @@ If we only consider the word similarity based on Cosine similarity with summing 
 
 If we only consider the word similarity based on Cosine similarity with averaging word vectors, the accuracy of predicting correct similar entities is 83.56%.
 
-The third similarity metric is the <b>Euclidean similarity</b>. It is a straight-line distance between two points in Euclidean space. Less the distance between two vectors is more the similarity between them. Following function is the eucledian similarity between two data points x and y.
+The third similarity metric is the <b>Euclidean similarity</b>. It is a straight-line distance between two points in Euclidean space. Less the distance between two vectors is more the similarity between them. Following function is the euclidean similarity between two data points x and y.
 
 <img src="https://latex.codecogs.com/svg.latex?\sqrt{\sum_{i=1}^n&space;(x_i-y_i)^2}"/>
 
-We have converted the distance to similarity by the following equation.<img src="https://latex.codecogs.com/svg.latex?d(x,y)"/> is the Eucledian distance from point x to point y.
+We have converted the distance to similarity by the following equation.<img src="https://latex.codecogs.com/svg.latex?d(x,y)"/> is the Euclidean distance from point x to point y.
 
 <img src="https://latex.codecogs.com/svg.latex?\frac{1}{1+d(x,y)}"/>
 
