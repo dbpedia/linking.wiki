@@ -1,12 +1,20 @@
-The project is divided into two parts.
+The project is divided into three parts.
+* UI Component
 * Java Component
-* Python Component
+* Python Component 
 
-The following steps are specific to [Anatomy Data Set](https://github.com/dbpedia/linking/wiki/DataSet#Anatomy_Dataset) 
-
-**1. Java Component**
+**1. UI Component**
 ***
-<h6>1.1. The first part</h6> is identifying the information need to be captured which can be used later in the similarity process.
+<h6>1.1.
+
+
+**2. Java Component**
+***
+2.1. Java Component is exposed as web-service.
+2.2. The entrance file of the java component is "com.ontosim.service.OntoSimService".
+2.3. The Java Component is responsible for a number of tasks.
+2.4. It first takes two inputs i.e. source and target ontology.
+2.5. It uses <a href="https://github.com/owlcs/owlapi/">OWL API</a> and <a href="http://www.hermit-reasoner.com/java.html">HermiT Reasoner</a> to extract information need to be captured which can be used later in the similarity process.
 For the linking process, we have considered the following information of a class. <br> 
   a. Label of the class. <br>
   b. IRI of the class. <br>
@@ -15,44 +23,10 @@ For the linking process, we have considered the following information of a class
   e. Equivalent classes of the class. <br>
   f. Disjoint classes of the class. <br>
   g. Restriction (such as "part of") <br>
-<table><tr><td>
-<img src="https://github.com/dbpedia/linking/blob/master/diagrams/ClassDiagramOntoSimCls.png" height="300" width="300"/>
-</td></tr><tr><td>Class Diagram of Ontology Class/Concept</td></tr>
-</table>
+2.6. All the information are written to into JSON format.
+2.7. **JAVA UNIT TEST FILE** <br>
+"com.ontosim.OntoSimTest"
 
-We have also created Model class for Object Property and Relation which will be used later for training and testing data.
-<table><tr>
-<td>
-<img src="https://github.com/dbpedia/linking/blob/master/diagrams/ClassDiagramOntoSimRel.png" height="200" width="200"/>
-</td>
-<td>
-<img src="https://github.com/dbpedia/linking/blob/master/diagrams/ClassDiagramOntoSimObjProp.png" height="200" width="200"/>
-</td>
-</tr><tr>
-<td>Class Diagram of Ontology Object Property</td>
-<td>Class Diagram of Ontology Class/Concept Relation</td>
-</tr>
-</table>
-
-<h6>1.2. The second part</h6> is parsing of ontology. We have used two main components. <br>
-   2.a <a href="https://github.com/owlcs/owlapi/">OWL API</a> <br>
-   2.b <a href="http://www.hermit-reasoner.com/java.html">HermiT Reasoner</a> <br>
-
-Using both of these, we have populated necessary information for Class/Concept, Object Property, and Relation such as label, IRI, Parent class, Child class, Equivalent class, Disjoint class, and restriction.  
-
-<h6>1.3. The third part</h6> is creating a web component which will be used to upload the source and target ontology (example human and mouse ontology for Anatomy Dataset)
-
-<table>
-<tr>
-<td>
-<img src="https://github.com/dbpedia/linking/blob/master/diagrams/WebHomeComponent.png" height="200" width="500"/>
-</td>
-</tr><tr>
-<td>Ontology Similarity HomePage</td>
-</tr>
-</table>
-
-The Java component is for reading and parsing the source and target ontology and produce JSON files which contain all the information.
 
 **2. Python Component**
 ***
