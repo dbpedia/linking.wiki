@@ -20,7 +20,7 @@
 
 **Project Documentation**
 * [Wireframes(current)](https://github.com/dbpedia/linking/wiki/WireFrames)
-* [Wireframes(probable)](https://github.com/dbpedia/linking/wiki/WireFrames(Probable))
+* [Wireframes(probable)](https://github.com/dbpedia/linking/wiki/WireFrames(Archived))
 
 **Result**
 
