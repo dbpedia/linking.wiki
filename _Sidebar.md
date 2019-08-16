@@ -18,8 +18,8 @@
 * [Project Structure & Flow](https://github.com/dbpedia/linking/wiki/ProjectFlowStructure)
 
 **Project Documentation**
-* [Wireframes(probable)](https://github.com/dbpedia/linking/wiki/WireFrames)
-* [Wireframes(probable)](https://github.com/dbpedia/linking/wiki/WireFrames)
+* [Wireframes(current)](https://github.com/dbpedia/linking/wiki/WireFrames)
+* [Wireframes(probable)](https://github.com/dbpedia/linking/wiki/WireFrames(Probable))
 
 **Bibliography**
 * [Research Paper](https://github.com/dbpedia/linking/wiki/Research-Papers)
