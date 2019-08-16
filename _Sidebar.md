@@ -23,6 +23,7 @@
 * [Wireframes(archived)](https://github.com/dbpedia/linking/wiki/WireFrames(Probable))
 
 **Result**
+* [Result](https://github.com/dbpedia/linking/wiki/Result)
 
 **Bibliography**
 * [Research Paper](https://github.com/dbpedia/linking/wiki/Research-Papers)
