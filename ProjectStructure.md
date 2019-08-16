@@ -51,12 +51,15 @@ Apart from main java components, utility files are used for different purposes. 
 This file will be different for different data-sets. <br>
 
 * 3.5. The fourth file is "CreateDictionary.py" which is responsible for creating a dictionary from the labels of each class, object property, and relation. The dictionary contains a unique number of words in both source and target ontology.
-**The Anatomy data set contains unique 2121 words.**
+**The Anatomy data set contains unique 2117 words.**
 
 For example in Anatomy Data set,
 `http://human.owl#NCI_C32308(Choroid_Plexus_of_the_Fourth_Ventricle)` is an entity from human ontology. In the dictionary `"Choroid", "plexus", "fourth", and "ventricle"` will be added.
 
-* 3.6. We have used different visualizations to find the frequency of the words and helped to identify the `stop words`, `word abbreviation` etc.
+* 3.6. PYTHON UTILITY FILE - (dictionary words)
+We have used different visualizations to find the frequency of the words and helped to identify the `stop words`, `word abbreviation` etc.
+
+"DictUtil.py" is responsible for creating two visualizations, the first one is a line graph for the frequency of each unique words. The second one is the word-cloud.
 
 <table>
 <tr>
@@ -67,6 +70,7 @@ For example in Anatomy Data set,
 <td>Line graph for first top 100 Dictionary Word with Frequency</td>
 </tr>
 </table>
+
 <table>
 <tr>
 <td>
