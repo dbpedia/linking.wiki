@@ -140,37 +140,23 @@ We have designed AutoEncoder to compress 300d(FastText vector) to low dimensions
 
 * 3.12. The eighth file is "GenWordSim.py", it is used for calculating the <b> word similarity </b>. The word similarity is the similarity score between two entities form Source and Target ontology. It only considers the entity word itself. We have only considered the vector obtained from <a href="https://github.com/facebookresearch/fastText">FastText</a> for each entity.
 
-The first similarity metric is <b>Word Mover’s Distance i.e. WMD</b>. It was proposed as a distance function between text documents. It uses normalized Bag of Words and Word Embeddings (e.g., word2vec) to calculate the distance between documents. It measures the dissimilarity between two text documents as the minimum amount of distance that the embedded words of one document need to "travel" to reach the embedded words of another document.
+The **first similarity metric** is <b>Word Mover’s Distance i.e. WMD</b>. It was proposed as a distance function between text documents. It uses normalized Bag of Words and Word Embeddings (e.g., word2vec) to calculate the distance between documents. It measures the dissimilarity between two text documents as the minimum amount of distance that the embedded words of one document need to "travel" to reach the embedded words of another document.
 
 We have used the WMD to find the minimum distance between two entities from source and target ontology. We have converted the distance to similarity by the following equation. <img src="https://latex.codecogs.com/svg.latex?d(x,y)"/> is the WMD distance from point x to point y.
 
 <img src="https://latex.codecogs.com/svg.latex?\frac{1}{1+d(x,y)}"/>
 
-If we only consider the word similarity based on WMD, the accuracy of predicting correct similar entities is 83.23%.
-
-The second similarity metric is the <b>Cosine similarity</b>. It is a measure of similarity between two non-zero vectors. It is measured by the cosine of the angle between them. Lower the angle between two vectors is more the similarity between them. Following function is the cosine similarity between two data points x and y.
+The **second similarity metric** is the <b>Cosine similarity</b>. It is a measure of similarity between two non-zero vectors. It is measured by the cosine of the angle between them. Lower the angle between two vectors is more the similarity between them. Following function is the cosine similarity between two data points x and y.
 
 <img src="https://latex.codecogs.com/svg.latex?cos(\pmb&space;x,\pmb&space;y)=\frac{\pmb&space;x\cdot\pmb&space;y}{||\pmb&space;x||\cdot||\pmb&space;y||}"/>
 
-For this, we need to create the vector for each entity. The entity is a group of words. We have considered two ways to find the resultant vector of an entity. The first one is summing up all the vectors(obtained from FastText) of the words present in the entity and the second one is averaging all the vectors(obtained from FastText) of the words present in the entity.
-
-If we only consider the word similarity based on Cosine similarity with summing up word vectors, the accuracy of predicting correct similar entities is 81.09%.
-
-If we only consider the word similarity based on Cosine similarity with averaging word vectors, the accuracy of predicting correct similar entities is 83.56%.
-
-The third similarity metric is the <b>Euclidean similarity</b>. It is a straight-line distance between two points in Euclidean space. Less the distance between two vectors is more the similarity between them. Following function is the euclidean similarity between two data points x and y.
+The **third similarity metric** is the <b>Euclidean similarity</b>. It is a straight-line distance between two points in Euclidean space. Less the distance between two vectors is more the similarity between them. Following function is the euclidean similarity between two data points x and y.
 
 <img src="https://latex.codecogs.com/svg.latex?\sqrt{\sum_{i=1}^n&space;(x_i-y_i)^2}"/>
 
 We have converted the distance to similarity by the following equation.<img src="https://latex.codecogs.com/svg.latex?d(x,y)"/> is the Euclidean distance from point x to point y.
 
 <img src="https://latex.codecogs.com/svg.latex?\frac{1}{1+d(x,y)}"/>
-
-For this, we need to create the vector for each entity. The entity is a group of words. We have considered two ways to find the resultant vector of an entity. The first one is summing up all the vectors(obtained from FastText) of the words present in the entity and the second one is averaging all the vectors(obtained from FastText) of the words present in the entity.
-
-If we only consider the word similarity based on Euclidean similarity with summing up word vectors, the accuracy of predicting correct similar entities is 81.09%.
-
-If we only consider the word similarity based on Euclidean similarity with averaging word vectors, the accuracy of predicting correct similar entities is 83.5%.
 
 <h6>2.7. The Seventh part</h6> is calculating meta similarity. For meta similarity, we have used the Recursive Neural Network.
 The Recursive Neural Network is an extension of a Recurrent Neural Network. In Recurrent Neural Network, only sequential input is considered but in Recursive Neural Network, tree or graph based input is considered. The problem with Recurrent Neural Network is sequential input can grow long and during backpropagation, the early words will have very less or no impact on the output. This is known as  the vanishing gradient problem
