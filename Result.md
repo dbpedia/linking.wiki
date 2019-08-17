@@ -15,4 +15,4 @@ Word Similarity Result
 </tr>
 </table>
 
-After metsimilarity, the accuracy is 85.92%
+After metasimilarity, the final accuracy is 85.92%
