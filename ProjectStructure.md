@@ -160,9 +160,28 @@ We have converted the distance to similarity by the following equation.<img src=
 
 
 Before moving to the calculate meta similarity, We need to populate the train data and create onto-connect model.
-* 3.13. 
 
-<h6>2.7. The Seventh part</h6> is calculating meta similarity. For meta similarity, we have used the Recursive Neural Network.
+* 3.13. **PYTHON UTILITY FILE - (saving training data)**
+"SaveTrainTest.py" is responsible for training data for training the neural network.
+
+Let us consider, the following is a training source ontology data.
+
+Here the concept/class is "h1". "h1" has meta information "parent class", "child class", "equivalent class", "disjoint class" and "restriction class". The parent classes of "h1" are p_1, .. , p_m. The child classes of "h1" are c_1, .. , c_n. The equivalent class of "h1" is "e_1". The disjoint class of "h1" is "d_1". There are two types of restriction of "h1". The first one is "r`" and the other one is "r``". For example, in anatomy data set, each data has two types of restrictions "part of" and "ObsoleteProperty". The "r`" type restrictions of "h1" are r`_1, .., r`_s. The "r``" type restrictions of "h1" are r``_1, .., r``_t.
+
+<table>
+<tr><td><img src="https://github.com/dbpedia/linking/blob/master/diagrams/train_eg_1.png" height="500" width="800"/></td></tr>
+<tr><td>Train Data example</td></tr>
+</tr>
+</table>
+
+
+* 3.14. **PYTHON UTILITY FILE - (checking training data)**
+
+"EntityTrainTestUtil.py" is responsible for checking whether the training data is created correctly or not.
+
+* 3.15.  **PYTHON UTILITY FILE - (training neural network)**
+
+For meta similarity, we have used the Recursive Neural Network.
 The Recursive Neural Network is an extension of a Recurrent Neural Network. In Recurrent Neural Network, only sequential input is considered but in Recursive Neural Network, tree or graph based input is considered. The problem with Recurrent Neural Network is sequential input can grow long and during backpropagation, the early words will have very less or no impact on the output. This is known as  the vanishing gradient problem
 Hochreiter (1998). Hochreiter and Schmidhuber (1997) proposed Long short term memory i.e. LSTM as Recurrent Neural Network which can remember long sequences.
 
@@ -184,20 +203,12 @@ Before, proceeding to Create a neural network model for calculating meta similar
 -- The evaluation of the accuracy depends on domain experts opinion.  <br>
 
 Let's first discuss the training part.
-Let us consider, the following is a training source ontology data.
 
-Here the concept/class is "h1". "h1" has meta information "parent class", "child class", "equivalent class", "disjoint class" and "restriction class". The parent classes of "h1" are p_1, .. , p_m. The child classes of "h1" are c_1, .. , c_n. The equivalent class of "h1" is "e_1". The disjoint class of "h1" is "d_1". There are two types of restriction of "h1". The first one is "r`" and the other one is "r``". For example, in anatomy data set, each data has two types of restrictions "part of" and "ObsoleteProperty". The "r`" type restrictions of "h1" are r`_1, .., r`_s. The "r``" type restrictions of "h1" are r``_1, .., r``_t.
-
-<table>
-<tr><td><img src="https://github.com/dbpedia/linking/blob/master/diagrams/train_eg_1.png" height="500" width="800"/></td></tr>
-<tr><td>Train Data example</td></tr>
-</tr>
-</table>
-
-Our probable Tree Network architecture for calculating meta similarity is as follows.
+Our Tree Network architecture for calculating meta similarity is as follows.
 
 <table>
 <tr><td><img src="https://github.com/dbpedia/linking/blob/master/diagrams/ms_tree_network.png" height="600" width="800"/></td></tr>
 <tr><td>Probable Meta Similarity Tree Network</td></tr>
 </tr>
 </table>
+
