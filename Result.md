@@ -14,3 +14,5 @@ Word Similarity Result
 <td>83.23%</td><td>81.09%</td><td>83.56%</td><td>81.09%</td><td>83.5%</td>
 </tr>
 </table>
+
+After metsimilarity, the accuracy is 85.92%
