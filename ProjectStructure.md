@@ -202,8 +202,6 @@ Before, proceeding to Create a neural network model for calculating meta similar
 -- The fourth one is we will use the entire target ontology data as test data.<br>
 -- The evaluation of the accuracy depends on domain experts opinion.  <br>
 
-Let's first discuss the training part.
-
 Our Tree Network architecture for calculating meta similarity is as follows.
 
 <table>
