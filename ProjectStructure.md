@@ -210,3 +210,9 @@ Our Tree Network architecture for calculating meta similarity is as follows.
 </tr>
 </table>
 
+"OntoTrain.py" is responsible for the training part.
+
+* 3.16. "OntoEvaluation.py" is responsible for testing part, it takes the target ontology data and converted into test data and will be applied on the neural network.
+Please Check the "result wiki" for the output of different data sets.
+
+* 3.17. "OntoFinish.py" is responsible for creating the output rdf file.  
