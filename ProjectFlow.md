@@ -9,16 +9,16 @@
 <table>
 <tr><td> Wireframe-(Home page)</td></tr>
 <tr><td>
-<img src="https://github.com/dbpedia/linking/blob/master/diagrams/wireframes/a1.png" height="400" width="800"/>
+<img src="https://github.com/dbpedia/linking/blob/master/diagrams/activity/a1.png" height="400" width="800"/>
 </td></tr>
 <tr><td>
-<img src="https://github.com/dbpedia/linking/blob/master/diagrams/wireframes/a2.png" height="400" width="800"/>
+<img src="https://github.com/dbpedia/linking/blob/master/diagrams/activity/a2.png" height="400" width="800"/>
 </td></tr>
 <tr><td>
-<img src="https://github.com/dbpedia/linking/blob/master/diagrams/wireframes/a3.png" height="400" width="800"/>
+<img src="https://github.com/dbpedia/linking/blob/master/diagrams/activity/a3.png" height="400" width="800"/>
 </td></tr>
 <tr><td>
-<img src="https://github.com/dbpedia/linking/blob/master/diagrams/wireframes/a4.png" height="400" width="800"/>
+<img src="https://github.com/dbpedia/linking/blob/master/diagrams/activity/a4.png" height="400" width="800"/>
 </td></tr>
 </table>
 
@@ -33,7 +33,7 @@
 <table>
 <tr><td> Wireframe-(Home page)</td></tr>
 <tr><td>
-<img src="https://github.com/dbpedia/linking/blob/master/diagrams/wireframes/a5.png" height="400" width="800"/>
+<img src="https://github.com/dbpedia/linking/blob/master/diagrams/activity/a5.png" height="400" width="800"/>
 </td></tr>
 </table>
 
@@ -48,7 +48,7 @@
 <table>
 <tr><td> Wireframe-(Home page)</td></tr>
 <tr><td>
-<img src="https://github.com/dbpedia/linking/blob/master/diagrams/wireframes/a6.png" height="400" width="800"/>
+<img src="https://github.com/dbpedia/linking/blob/master/diagrams/activity/a6.png" height="400" width="800"/>
 </td></tr>
 </table>
 
@@ -62,7 +62,7 @@
 <table>
 <tr><td> Wireframe-(Home page)</td></tr>
 <tr><td>
-<img src="https://github.com/dbpedia/linking/blob/master/diagrams/wireframes/a8.png" height="400" width="800"/>
+<img src="https://github.com/dbpedia/linking/blob/master/diagrams/activity/a8.png" height="400" width="800"/>
 </td></tr>
 </table>
 
@@ -76,6 +76,6 @@
 <table>
 <tr><td> Wireframe-(Home page)</td></tr>
 <tr><td>
-<img src="https://github.com/dbpedia/linking/blob/master/diagrams/wireframes/a7.png" height="400" width="800"/>
+<img src="https://github.com/dbpedia/linking/blob/master/diagrams/activity/a7.png" height="400" width="800"/>
 </td></tr>
 </table>
