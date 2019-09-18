@@ -11,7 +11,10 @@ Before setup check the software details mentioned in [Configuration](https://git
 * This is the easiest way to set up the entire code(UI, Java, Python).
 * For this, we need [Docker](https://github.com/dbpedia/linking/wiki/Configuration#installation-tool) software tool.
 * First step is to clone the [dbpedia/linking](https://github.com/dbpedia/linking) to a local system.
-* First download two pre-trained models. The first one is pre-trained (FastText model-English: bin+text, text-wiki.en.bin)[https://fasttext.cc/docs/en/pretrained-vectors.html] and the second one is OntoConnect-Model. 
+* First download two pre-trained models. 
+ * The first one is pre-trained (FastText model-English: bin+text, text-wiki.en.bin)[https://fasttext.cc/docs/en/pretrained-vectors.html] 
+ * The second one is OntoConnect-Model. We will update models for different datasets.
+   * For [Anatomy Dataset](http://oaei.ontologymatching.org/2019/anatomy/index.html), download the model from [GitLink](https://github.com/dbpedia/linking/tree/master/tmp_model/anatomy) ~ model_300_mean_anatomy.pt
 * There should be a bash script file named "ontobuilt.sh".
 * Give permission to the script.
 ```
