@@ -15,4 +15,10 @@ Word Similarity Result
 </tr>
 </table>
 
-After metasimilarity, the final accuracy is 85.92%
+After metasimilarity, 
+
+* If we consider the first predicted output, the accuracy is 84.4%
+* If we consider the first two predicted output, the accuracy is 87.64%
+* If we consider the first three predicted output, the accuracy is 89.11%
+* If we consider the first four predicted output, the accuracy is 89.97%
+* If we consider the first five predicted output, the accuracy is 90.38%
