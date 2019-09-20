@@ -36,3 +36,6 @@ The application is tested in the following system.
 4. python packages 
    1. nltk, re, json, traceback, numpy,  datetime, operator, math, collections 
    1. fastText (https://github.com/facebookresearch/fastText.git) 
+
+5. Browser
+   1. We have tested the code in Firefox(Version 69.0.1 (64-bit)) and Chrome(Version 77.0.3865.90 (Official Build) (64-bit)).
