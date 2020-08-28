@@ -25,7 +25,3 @@
 **Project Timeline**
 * [Timeline](https://github.com/dbpedia/linking/wiki/Timeline)
 * [Daily Diary](https://github.com/dbpedia/linking/wiki/DailyDiary)
-
-**Project Documentation**
-* [Wireframes(current)](https://github.com/dbpedia/linking/wiki/WireFrames)
-* [Wireframes(archived)](https://github.com/dbpedia/linking/wiki/WireFrames(Probable))
