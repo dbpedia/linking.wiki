@@ -24,6 +24,11 @@ _(Type "y" )_
 _(Type "web" )_ <br>
 _( Now it will check both the models are present or not. If not then stop the process and Follow [Setup Guide](https://github.com/dbpedia/linking/wiki/Setup_Guide) )_
 
+_( Now open browser (Firefox), and go to **http://localhost:8080/OntoSimilarity/** )_ <br>
+_( Select the source and target owl files and output alignment file will be generated )_
+
+
+
 ### 2) If you already created the docker image then follow the below instructions.
 ```
 ./ontobuilt.sh prod start
