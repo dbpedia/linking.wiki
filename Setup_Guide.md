@@ -19,9 +19,9 @@ cd linking
 ```
 4) Now Copy the models into the correct folder.
   * fast.bin <br>
-<>/linking/OntoSim/linking_python/py_model/model/fasttext
+<>/linking/OntoSim/linking_python/py_model/model/fasttext/
   * model_final_anatomy.pt <br>
-<>/linking/OntoSim/linking_python/py_model/model/onto_model
+<>/linking/OntoSim/linking_python/py_model/model/onto_model/
 5) There are three components in OntoConnect.
   * For UI, follow [OntoConnect-UI](https://github.com/dbpedia/linking/wiki/OntoConnect-UI-Setup)
   * For BATCH, follow [OntoConnect-BATCH](https://github.com/dbpedia/linking/wiki/OntoConnect-BATCH-Setup)
