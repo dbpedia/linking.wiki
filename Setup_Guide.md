@@ -1,10 +1,18 @@
-We have two types Setup.<br>
-1) Script Setup <br>
-2) Docker Setup <br>
-3) Source Code Setup <br>
+Before setup, check the software details mentioned in [**Configuration**](https://github.com/dbpedia/linking/wiki/Configuration)
 
-Before setup check the software details mentioned in [Configuration](https://github.com/dbpedia/linking/wiki/Configuration)
-
+1) Create a folder (Say "OntoConn"). <br>
+2) Change you current directory to "OntoConn". <br>
+```
+cd OntoConn
+```
+3) Clone the git repository. It should create a folder named "linking" and all the files should be downloaded into the "linking" folder. <br>
+```
+git clone https://github.com/dbpedia/linking.git
+```
+4) Change your current directory to "linking".
+```
+cd linking
+```
 ***
 
 ### 1) Script Setup
