@@ -1,17 +1,17 @@
 Before setup, 
-1)Check the software details mentioned in [**Configuration**](https://github.com/dbpedia/linking/wiki/Configuration). Make sure the docker is installed.
-2)Then, download two pre-trained models from [**Model**](https://github.com/dbpedia/linking/wiki/Model). Download correct models based on which dataset you are working on.
-3)Clone the [dbpedia/linking](https://github.com/dbpedia/linking) to a local system.
-  *Create a folder (Say "OntoConn").
-  *Change your current directory to "OntoConn".
+1)Check the software details mentioned in [**Configuration**](https://github.com/dbpedia/linking/wiki/Configuration). Make sure the docker is installed. <br>
+2)Then, download two pre-trained models from [**Model**](https://github.com/dbpedia/linking/wiki/Model). Download correct models based on which dataset you are working on. <br>
+3)Clone the [dbpedia/linking](https://github.com/dbpedia/linking) to a local system. <br>
+  * Create a folder (Say "OntoConn").
+  * Change your current directory to "OntoConn".
 ```
 cd OntoConn
 ```
-  *Clone the git repository. It should create a folder named "linking" and all the files should be downloaded into the "linking" folder.
+  * Clone the git repository. It should create a folder named "linking" and all the files should be downloaded into the "linking" folder.
 ```
 git clone https://github.com/dbpedia/linking.git
 ```
-  *Change your current directory to "linking".
+  * Change your current directory to "linking".
 ```
 cd linking
 ```
