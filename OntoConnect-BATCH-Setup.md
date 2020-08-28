@@ -17,26 +17,28 @@ _(Then it will ask )_
 ```
 --> Do you want to build from scratch [Y/N]?
 ```
-_(Mention y )_
+_(Type y )_
 ```
 --> What you want to build [WEB/BATCH/OAEI]?
 ```
-_(Mention batch )_ <br>
+_(Type batch )_ <br>
 _( Now it will check both the models are present or not. If not then stop the process and Follow [Setup Guide](https://github.com/dbpedia/linking/wiki/Setup_Guide) )_
 ```
 ------> Please Enter Source & Target OWL file path
 ```
-_(Mention the **full path**.)_ <br>
+_(Type the **full path**.)_ <br>
 _(Copy the **input files (source & target files)** into this path. For example, "human.owl" and "mouse.owl" for "Anatomy")_ <br>
-_(This path should contain both the input files (source & target files) and the output alignment file would be generated in the same path.)_
+_(This path should contain both the input files (source & target files) and the output alignment file would be generated in the same path.)_ <br>
+_(This path should only contain **forward-slash (/)**. For windows user, please change the slashes in the path. Do not append any slash at the end of the path. )_
+_(Example:- /Users/xyz/project/OntoConnect/input  )_
 ```
 ------> Please Enter Source OWL file name
 ```
-_(Mention only the **source file name** only. For example, "human.owl" for "Anatomy")_
+_(Type only the **source file name** only. For example, "human.owl" for "Anatomy")_
 ```
 ------> Please Enter Target OWL file name
 ```
-_(Mention only the **target file name** only. For example, "mouse.owl" for "Anatomy")_
+_(Type only the **target file name** only. For example, "mouse.owl" for "Anatomy")_
 
 ### 2) If you already created the docker image then follow the below instructions.
 ```
@@ -47,30 +49,34 @@ _(Then it will ask )_
 ```
 --> Do you want to build from scratch [Y/N]?
 ```
-_(Mention n )_
+_(Type n )_
 ```
 --> What you want to build [WEB/BATCH/OAEI]?
 ```
-_(Mention batch )_
+_(Type batch )_
 ```
 ------> Please Enter Source & Target OWL file path
 ```
-_(Mention the **full path**.)_ <br>
+_(Type the **full path**.)_ <br>
 _(Copy the **input files (source & target files)** into this path. For example, "human.owl" and "mouse.owl" for "Anatomy")_ <br>
-_(This path should contain both the input files (source & target files) and the output alignment file would be generated in the same path.)_
+_(This path should contain both the input files (source & target files) and the output alignment file would be generated in the same path.)_ <br>
+_(This path should only contain **forward-slash (/)**. For windows user, please change the slashes in the path. Do not append any slash at the end of the path. )_
+_(Example:- /Users/xyz/project/OntoConnect/input  )_
 ```
 ------> Please Enter Source OWL file name
 ```
-_(Mention only the **source file name** only. For example, "human.owl" for "Anatomy")_
+_(Type only the **source file name** only. For example, "human.owl" for "Anatomy")_
 ```
 ------> Please Enter Target OWL file name
 ```
-_(Mention only the **target file name** only. For example, "mouse.owl" for "Anatomy")_
+_(Type only the **target file name** only. For example, "mouse.owl" for "Anatomy")_
 ## OntoConnect BATCH STOP
 ```
 ./ontobuilt.sh prod stop
 ```
+_(For windows user, >> ontobuilt.sh prod stop )_
 ## OntoConnect BATCH DELETE
 ```
 ./ontobuilt.sh prod del
 ```
+_(For windows user, >> ontobuilt.sh prod del )_
