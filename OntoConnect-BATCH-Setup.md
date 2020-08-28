@@ -21,7 +21,7 @@ _( Now it will check both the models are present or not. If not then stop the pr
 ```
 ------> Please Enter Source & Target OWL file path
 ```
-_(Mention only the **path**. This path should be used to read the input files (source & target files) and the output alignment file would be generated in the same path.)_ <br>
+_(Mention only the **path**. This path should contain both the input files (source & target files) and the output alignment file would be generated in the same path.)_ <br>
 _(Copy the **input files (source & target files)** into this path. For example, "human.owl" and "mouse.owl" for "Anatomy")_
 ```
 ------> Please Enter Source OWL file name
@@ -49,7 +49,7 @@ _(Mention batch )_
 ```
 ------> Please Enter Source & Target OWL file path
 ```
-_(Mention only the **path**. This path should be used to read the input files (source & target files) and the output alignment file should be generated.)_ <br>
+_(Mention only the **path**. This path should contain both the input files (source & target files) and the output alignment file would be generated in the same path.)_ <br>
 _(Copy the **input files (source & target files)** into this path. For example, "human.owl" and "mouse.owl" for "Anatomy")_
 ```
 ------> Please Enter Source OWL file name
