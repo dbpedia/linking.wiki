@@ -7,6 +7,7 @@
 ```
 ./ontobuilt.sh prod start
 ```
+_(For windows user, >> ontobuilt.sh prod start )_ <br>
 _(Then it will ask )_
 ```
 --> Do you want to build from scratch [Y/N]?
