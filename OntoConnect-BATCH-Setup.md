@@ -1,4 +1,4 @@
-### OntoConnect BATCH Setup
+## OntoConnect BATCH Setup
 ***
 * First, make sure you are in the "linking" folder. There should be a bash script file named "ontobuilt.sh". <br>
 * Second, make sure you are executing the below instructions as the **root user** or as **administrator**.<br>
@@ -7,8 +7,8 @@
     ```
     docker pull ubuntu:18.04
     ```
-### OntoConnect BATCH START
-1) If you are running the batch for the **first time**.
+## OntoConnect BATCH START
+### 1) If you are running the batch for the **first time**.
 ```
 ./ontobuilt.sh prod start
 ```
@@ -38,7 +38,7 @@ _(Mention only the **source file name** only. For example, "human.owl" for "Anat
 ```
 _(Mention only the **target file name** only. For example, "mouse.owl" for "Anatomy")_
 
-2) If you already created the docker image then follow the below instructions.
+### 2) If you already created the docker image then follow the below instructions.
 ```
 ./ontobuilt.sh prod start
 ```
@@ -66,11 +66,11 @@ _(Mention only the **source file name** only. For example, "human.owl" for "Anat
 ------> Please Enter Target OWL file name
 ```
 _(Mention only the **target file name** only. For example, "mouse.owl" for "Anatomy")_
-### OntoConnect BATCH STOP
+## OntoConnect BATCH STOP
 ```
 ./ontobuilt.sh prod stop
 ```
-### OntoConnect BATCH DELETE
+## OntoConnect BATCH DELETE
 ```
 ./ontobuilt.sh prod del
 ```
