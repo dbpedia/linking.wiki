@@ -1,1 +1,66 @@
 ### OntoConnect BATCH Setup
+***
+* First, make sure you are in the "linking" folder. There should be a bash script file named "ontobuilt.sh". <br>
+### OntoConnect BATCH START
+1) If you are running the batch for the **first time**.
+```
+./ontobuilt.sh prod start
+```
+_(Then it will ask )_
+```
+--> Do you want to build from scratch [Y/N]?
+```
+_(Mention y )_
+```
+--> What you want to build [WEB/BATCH/OAEI]?
+```
+_(Mention batch )_ <br>
+_( Now it will check both the models are present or not. If not then stop the process and Follow [Setup Guide](https://github.com/dbpedia/linking/wiki/Setup_Guide) )_
+```
+------> Please Enter Source & Target OWL file path
+```
+_(Mention only the **path**. This path should be used to read the input files (source & target files) and the output alignment file should be generated.)_ <br>
+_(Copy the **input files (source & target files)** into this path. For example, "human.owl" and "mouse.owl" for "Anatomy")_
+```
+------> Please Enter Source OWL file name
+```
+_(Mention only the **source file name** only. For example, "human.owl" for "Anatomy")_
+```
+------> Please Enter Target OWL file name
+```
+_(Mention only the **target file name** only. For example, "mouse.owl" for "Anatomy")_
+
+2) If you already created the docker image then follow the below instructions.
+```
+./ontobuilt.sh prod start
+```
+_(Then it will ask )_
+```
+--> Do you want to build from scratch [Y/N]?
+```
+_(Mention n )_
+```
+--> What you want to build [WEB/BATCH/OAEI]?
+```
+_(Mention batch )_
+```
+------> Please Enter Source & Target OWL file path
+```
+_(Mention only the **path**. This path should be used to read the input files (source & target files) and the output alignment file should be generated.)_ <br>
+_(Copy the **input files (source & target files)** into this path. For example, "human.owl" and "mouse.owl" for "Anatomy")_
+```
+------> Please Enter Source OWL file name
+```
+_(Mention only the **source file name** only. For example, "human.owl" for "Anatomy")_
+```
+------> Please Enter Target OWL file name
+```
+_(Mention only the **target file name** only. For example, "mouse.owl" for "Anatomy")_
+### OntoConnect BATCH STOP
+```
+./ontobuilt.sh prod stop
+```
+### OntoConnect BATCH DELETE
+```
+./ontobuilt.sh prod del
+```
