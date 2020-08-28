@@ -25,4 +25,4 @@ Before setup, <br>
 5) There are three components in OntoConnect.
    * For UI, follow [OntoConnect-UI](https://github.com/dbpedia/linking/wiki/OntoConnect-UI-Setup)
    * For BATCH, follow [OntoConnect-BATCH](https://github.com/dbpedia/linking/wiki/OntoConnect-BATCH-Setup)
-   * For OAEI, follow [OntoConnect-UI](https://github.com/dbpedia/linking/wiki/OntoConnect-OAEI-Setup)
+   * For OAEI, follow [OntoConnect-OAEI](https://github.com/dbpedia/linking/wiki/OntoConnect-OAEI-Setup)
