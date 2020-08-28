@@ -25,9 +25,11 @@ _(Type "web" )_ <br>
 _( Now it will check both the models are present or not. If not then stop the process and Follow [Setup Guide](https://github.com/dbpedia/linking/wiki/Setup_Guide) )_
 
 _( Now open browser (Firefox), and go to **http://localhost:8080/OntoSimilarity/** )_ <br>
-_( Select the source and target owl files and output alignment file will be generated )_
+_( Browse and Upload the source and target owl files )_
 
-
+<img src="https://github.com/dbpedia/linking/blob/master/diagrams/OnConn_Home.png" height="200" width="700">
+<br> _( The output alignment file will be generated )_
+<img src="https://github.com/dbpedia/linking/blob/master/diagrams/OntoConn_Result.png" height="200" width="700">
 
 ### 2) If you already created the docker image then follow the below instructions.
 ```
@@ -42,7 +44,15 @@ _(Type "n" )_
 ```
 --> What you want to build [WEB/BATCH/OAEI]?
 ```
-_(Type "web" )_
+_(Type "web" )_ <br>
+_( Now it will check both the models are present or not. If not then stop the process and Follow [Setup Guide](https://github.com/dbpedia/linking/wiki/Setup_Guide) )_
+
+_( Now open browser (Firefox), and go to **http://localhost:8080/OntoSimilarity/** )_ <br>
+_( Browse and Upload the source and target owl files )_
+
+<img src="https://github.com/dbpedia/linking/blob/master/diagrams/OnConn_Home.png" height="200" width="700">
+<br> _( The output alignment file will be generated )_
+<img src="https://github.com/dbpedia/linking/blob/master/diagrams/OntoConn_Result.png" height="200" width="700">
 
 ## OntoConnect UI STOP
 ```
