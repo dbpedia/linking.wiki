@@ -11,6 +11,7 @@
 **Project Setup**
 * [Setup Guide](https://github.com/dbpedia/linking/wiki/Setup_Guide)
 * [Configuration](https://github.com/dbpedia/linking/wiki/Configuration)
+* [Model](https://github.com/dbpedia/linking/wiki/Model)
 
 **Result**
 * [Result](https://github.com/dbpedia/linking/wiki/Result)
