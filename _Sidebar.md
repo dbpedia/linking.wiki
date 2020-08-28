@@ -9,8 +9,8 @@
 * [Data](https://github.com/dbpedia/linking/wiki/DataSet)
 
 **Project Setup**
-* [Configuration](https://github.com/dbpedia/linking/wiki/Configuration)
 * [Setup Guide](https://github.com/dbpedia/linking/wiki/Setup_Guide)
+* [Configuration](https://github.com/dbpedia/linking/wiki/Configuration)
 
 **Result**
 * [Result](https://github.com/dbpedia/linking/wiki/Result)
