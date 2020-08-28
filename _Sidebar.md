@@ -12,7 +12,8 @@
 * [Setup Guide](https://github.com/dbpedia/linking/wiki/Setup_Guide)
 * [Configuration](https://github.com/dbpedia/linking/wiki/Configuration)
 * [Model](https://github.com/dbpedia/linking/wiki/Model)
-https://github.com/dbpedia/linking/wiki/OntoConnect-UI-SetUP
+https://github.com/dbpedia/linking/wiki/OntoConnect-UI-Setup
+https://github.com/dbpedia/linking/wiki/OntoConnect-BATCH-Setup
 
 **Result**
 * [Result](https://github.com/dbpedia/linking/wiki/Result)
