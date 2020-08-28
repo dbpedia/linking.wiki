@@ -2,6 +2,7 @@
 ***
 * First, make sure you are in the "linking" folder. There should be a bash script file named "ontobuilt.sh". <br>
 * Second, make sure you are executing the below instructions as the **root user** or as **administrator**.<br>
+* Third, make sure docker is started in your local machine.<br>
 ### OntoConnect BATCH START
 1) If you are running the batch for the **first time**.
 ```
