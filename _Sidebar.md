@@ -3,7 +3,8 @@
 
 **Getting Started**
 * [Introduction]()
-* [Previous Work](https://github.com/dbpedia/linking/wiki/PrevWork)
+* [Previous Tool](https://github.com/dbpedia/linking/wiki/PrevWork)
+* [Previous Research Paper](https://github.com/dbpedia/linking/wiki/Research-Papers)
 
 **Data set**
 * [Data](https://github.com/dbpedia/linking/wiki/DataSet)
@@ -18,9 +19,6 @@
 
 **Result**
 * [Result](https://github.com/dbpedia/linking/wiki/Result)
-
-**Bibliography**
-* [Research Paper](https://github.com/dbpedia/linking/wiki/Research-Papers)
 
 **Project Timeline**
 * [Timeline](https://github.com/dbpedia/linking/wiki/Timeline)
