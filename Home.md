@@ -1,4 +1,4 @@
-**# Workflow for linking External datasets**
+**# OntoConnect - linking External datasets**
 
 The requirement of the project is to create a workflow for entity linking between DBpedia and external data set. Entity linking is a process of ontology alignment or ontology mapping between source and target ontology. In this workflow, the goal is to detect similar concepts/classes between the source and target ontology.
 
