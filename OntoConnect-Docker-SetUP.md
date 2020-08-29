@@ -16,6 +16,11 @@ Before setup, <br>
    ```
    ./ontodockerbuilt.sh prod start
    ```
+   _( Now open browser (eg: Firefox, Chrome), and go to **http://localhost:8080/OntoSimilarity/** )_ <br>
+   _( Browse and Upload the source and target owl files )_<br> 
+   <img src="https://github.com/dbpedia/linking/blob/master/diagrams/OnConn_Home.png" height="200" width="700"> <br> 
+   _( The output alignment file will be generated )_<br> 
+   <img src="https://github.com/dbpedia/linking/blob/master/diagrams/OntoConn_Result.png" height="200" width="700">
    * To stop the project
    ```
    ./ontodockerbuilt.sh prod stop
