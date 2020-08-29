@@ -56,6 +56,7 @@ Before setup, <br>
       ------> Please Enter Target OWL file name
       ```
       _(Type only the **target file name** only. For example, "mouse.owl" for "Anatomy")_
+      _(Output file should be generated with the current time format (yyyy_MM_dd_HH_mm_ss)  )_
    * To **stop** the project
    ```
    ./ontodockerbuilt.sh prod stop
