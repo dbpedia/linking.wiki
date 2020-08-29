@@ -32,15 +32,35 @@ Before setup, <br>
    * https://github.com/dbpedia/linking/blob/master/dockerhub/ontodockerbatch.sh
 2) Change your current directory to the directory where script files are downloaded.
 3) Now execute the below command in terminal/command prompt
-   * To start the project
+   * To **start** the project
    ```
    ./ontodockerbuilt.sh prod start
    ```
-   * To stop the project
+      ```
+      --> What you want to run [WEB/BATCH/OAEI]?
+      ```
+      _(Type "batch" )_ <br>
+      ```
+      ------> Please Enter Source & Target OWL file path
+      ```
+      _(Type the **full path**.)_ <br>
+      _(Copy the **input files (source & target files)** into this path. For example, "human.owl" and "mouse.owl" for "Anatomy")_ <br>
+      _(This path should contain both the input files (source & target files) and the output alignment file would be generated in the same path.)_ <br>
+      _(This path should only contain **forward-slash (/)**. For windows user, please change the slashes in the path. Do not append any slash at the end of the path. )_ <br>
+      _(Example:- /Users/xyz/project/OntoConnect/input  )_
+      ```
+      ------> Please Enter Source OWL file name
+      ```
+      _(Type only the **source file name** only. For example, "human.owl" for "Anatomy")_
+      ```
+      ------> Please Enter Target OWL file name
+      ```
+      _(Type only the **target file name** only. For example, "mouse.owl" for "Anatomy")_
+   * To **stop** the project
    ```
    ./ontodockerbuilt.sh prod stop
    ```
-   * To delete the project
+   * To **delete** the project
    ```
    ./ontodockerbuilt.sh prod del
    ```
