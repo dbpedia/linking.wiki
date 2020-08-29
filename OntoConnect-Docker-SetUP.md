@@ -16,6 +16,10 @@ Before setup, <br>
    ```
    ./ontodockerbuilt.sh prod start
    ```
+   ```
+   --> What you want to run [WEB/BATCH/OAEI]?
+   ```
+   _(Type "web" )_ <br>
    _( Now open browser (eg: Firefox, Chrome), and go to **http://localhost:8080/OntoSimilarity/** )_ <br>
    _( Browse and Upload the source and target owl files )_<br> 
    <img src="https://github.com/dbpedia/linking/blob/master/diagrams/OnConn_Home.png" height="200" width="700"> <br> 
