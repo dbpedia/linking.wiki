@@ -16,7 +16,7 @@
 * [UI Setup Guide](https://github.com/dbpedia/linking/wiki/OntoConnect-UI-Setup)
 * [BATCH Setup Guide](https://github.com/dbpedia/linking/wiki/OntoConnect-BATCH-Setup)
 * [OAEI Setup Guide](https://github.com/dbpedia/linking/wiki/OntoConnect-OAEI-Setup)
-* [OAEI Docker SetUp](https://github.com/dbpedia/linking/wiki/OntoConnect-Docker-SetUP)
+* [OntoConnect Docker SetUp](https://github.com/dbpedia/linking/wiki/OntoConnect-Docker-SetUP)
 
 **Result**
 * [Result](https://github.com/dbpedia/linking/wiki/Result)
