@@ -11,6 +11,12 @@ Before setup, <br>
    * https://github.com/dbpedia/linking/blob/master/dockerhub/ontodockerbuilt.sh
    * https://github.com/dbpedia/linking/blob/master/dockerhub/ontodockerweb.sh
 2) Change your current directory to the directory where script files are downloaded.
+   ```
+   chmod 777 ontodockerbuilt.sh
+   ```
+   ```
+   chmod 777 ontodockerweb.sh
+   ```
 3) Now execute the below command in terminal/command prompt
    * To start the project
    ```
@@ -40,6 +46,12 @@ Before setup, <br>
    * https://github.com/dbpedia/linking/blob/master/dockerhub/ontodockerbuilt.sh
    * https://github.com/dbpedia/linking/blob/master/dockerhub/ontodockerbatch.sh
 2) Change your current directory to the directory where script files are downloaded.
+  ```
+   chmod 777 ontodockerbuilt.sh
+   ```
+   ```
+   chmod 777 ontodockerbatch.sh
+   ```
 3) Now execute the below command in terminal/command prompt
    * To **start** the project
    ```
