@@ -7,10 +7,12 @@ Before setup, <br>
 
 ### OntoConnect-UI-Docker Setup
 ***
+1) You can follow this youtube link for the installation steps of OntoConnect-UI-Docker.
+[OntoConnect UI Using DockerImage from DockerHub](https://www.youtube.com/watch?v=LC12dSaaSdY)
 1) Download the following files from the [dbpedia/linking](https://github.com/dbpedia/linking).
    * https://github.com/dbpedia/linking/blob/master/dockerhub/ontodockerbuilt.sh
    * https://github.com/dbpedia/linking/blob/master/dockerhub/ontodockerweb.sh
-2) Change your current directory to the directory where script files are downloaded.
+2) Change your current directory to the directory where script files are downloaded. Give proper permission to these script files.
    ```
    chmod 777 ontodockerbuilt.sh
    ```
