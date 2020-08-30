@@ -22,7 +22,11 @@ Before setup, <br>
 <>/linking/OntoSim/linking_python/py_model/model/fasttext/
    * model_final_anatomy.pt <br>
 <>/linking/OntoSim/linking_python/py_model/model/onto_model/
-5) There are three components in OntoConnect.
+5) Now give permission to the entire folder "linking" and everything under "linking" folder. First, make sure you are at the parent folder of the "linking" folder.
+   ```
+   chmod -R 777 linking
+   ```
+6) There are three components in OntoConnect.
    * For UI, follow [OntoConnect-UI](https://github.com/dbpedia/linking/wiki/OntoConnect-UI-Setup)
    * For BATCH, follow [OntoConnect-BATCH](https://github.com/dbpedia/linking/wiki/OntoConnect-BATCH-Setup)
    * For OAEI, follow [OntoConnect-OAEI](https://github.com/dbpedia/linking/wiki/OntoConnect-OAEI-Setup)
