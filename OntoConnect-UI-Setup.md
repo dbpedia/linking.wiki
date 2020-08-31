@@ -1,5 +1,5 @@
 ## OntoConnect-UI Setup
-   * [OntoConnect UI START Video demonstration Link](https://www.youtube.com/watch?v=pxEE2Jyqkgg)
+   * [OntoConnect UI From Source Code - Video demonstration Link](https://www.youtube.com/watch?v=pxEE2Jyqkgg)
 
 ***
 * First, make sure you are in the "linking" folder. There should be a bash script file named "ontobuilt.sh". <br>
