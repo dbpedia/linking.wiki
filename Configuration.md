@@ -3,5 +3,5 @@
 
 ## Following is the minimum docker configuration based on the dataset.
    * Anatomy- 100d
-     * Memory- 4GB
-     * Disk Space- 16GB
+     * Memory- 6GB or more
+     * Disk Space- 16GB or more
