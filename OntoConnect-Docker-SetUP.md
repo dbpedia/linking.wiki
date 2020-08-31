@@ -7,19 +7,18 @@ Before setup, <br>
 
 ### OntoConnect-UI-Docker Setup
 ***
-1) You can follow this youtube link for the installation steps of OntoConnect-UI-Docker. <br>
-[OntoConnect UI Using DockerImage from DockerHub](https://www.youtube.com/watch?v=LC12dSaaSdY)
-1) Download the following files from the [dbpedia/linking](https://github.com/dbpedia/linking).
+1) [OntoConnect UI From DockerHub - Video demonstration Link](https://www.youtube.com/watch?v=KxCO70_l1Rc)
+2) Download the following files from the [dbpedia/linking](https://github.com/dbpedia/linking).
    * https://github.com/dbpedia/linking/blob/master/dockerhub/ontodockerbuilt.sh
    * https://github.com/dbpedia/linking/blob/master/dockerhub/ontodockerweb.sh
-2) Change your current directory to the directory where script files are downloaded. Give proper permission to these script files.
+3) Change your current directory to the directory where script files are downloaded. Give proper permission to these script files.
    ```
    chmod 777 ontodockerbuilt.sh
    ```
    ```
    chmod 777 ontodockerweb.sh
    ```
-3) Now execute the below command in terminal/command prompt
+4) Now execute the below command in terminal/command prompt
    * To start the project
    ```
    ./ontodockerbuilt.sh prod start
@@ -37,24 +36,33 @@ Before setup, <br>
    ```
    ./ontodockerbuilt.sh prod stop
    ```
+   ```
+   --> What you want to run [WEB/BATCH/OAEI]?
+   ```
+   _(Type "web" )_ <br>
    * To delete the project
    ```
    ./ontodockerbuilt.sh prod del
    ```
+   ```
+   --> What you want to run [WEB/BATCH/OAEI]?
+   ```
+   _(Type "web" )_ <br>
 
 ### OntoConnect-BATCH-Docker Setup
 ***
-1) Download the following files from the [dbpedia/linking](https://github.com/dbpedia/linking).
+1) [OntoConnect Batch From DockerHub - Video demonstration Link](https://www.youtube.com/watch?v=bxt_i7O6kic)
+2) Download the following files from the [dbpedia/linking](https://github.com/dbpedia/linking).
    * https://github.com/dbpedia/linking/blob/master/dockerhub/ontodockerbuilt.sh
    * https://github.com/dbpedia/linking/blob/master/dockerhub/ontodockerbatch.sh
-2) Change your current directory to the directory where script files are downloaded.
+3) Change your current directory to the directory where script files are downloaded.
   ```
    chmod 777 ontodockerbuilt.sh
    ```
    ```
    chmod 777 ontodockerbatch.sh
    ```
-3) Now execute the below command in terminal/command prompt
+4) Now execute the below command in terminal/command prompt
    * To **start** the project
    ```
    ./ontodockerbuilt.sh prod start
@@ -84,10 +92,18 @@ Before setup, <br>
    ```
    ./ontodockerbuilt.sh prod stop
    ```
+   ```
+   --> What you want to run [WEB/BATCH/OAEI]?
+   ```
+   _(Type "batch" )_ <br>
    * To **delete** the project
    ```
    ./ontodockerbuilt.sh prod del
    ```
+   ```
+   --> What you want to run [WEB/BATCH/OAEI]?
+   ```
+   _(Type "batch" )_ <br>
 
 ### OntoConnect-OAEI-Docker Setup
 ***
