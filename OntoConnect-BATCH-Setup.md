@@ -1,4 +1,5 @@
 ## OntoConnect BATCH Setup
+   * [OntoConnect BATCH From Source Code - Video demonstration Link](https://www.youtube.com/watch?v=8AI5-92CJdk)
 ***
 * First, make sure you are in the "linking" folder. There should be a bash script file named "ontobuilt.sh". <br>
 * Second, make sure you are executing the below instructions as the **root user** or as **administrator**.<br>
@@ -75,8 +76,16 @@ _(Type only the **target file name** only. For example, "mouse.owl" for "Anatomy
 ./ontobuilt.sh prod stop
 ```
 _(For windows user, >> ontobuilt.sh prod stop )_
+```
+--> What you want to build [WEB/BATCH/OAEI]?
+```
+_(Type "batch" )_ <br>
 ## OntoConnect BATCH DELETE
 ```
 ./ontobuilt.sh prod del
 ```
 _(For windows user, >> ontobuilt.sh prod del )_
+```
+--> What you want to build [WEB/BATCH/OAEI]?
+```
+_(Type "batch" )_ <br>
