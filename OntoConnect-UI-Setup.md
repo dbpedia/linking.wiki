@@ -1,4 +1,6 @@
 ## OntoConnect-UI Setup
+   * [OntoConnect UI START Video demonstration Link](https://www.youtube.com/watch?v=pxEE2Jyqkgg)
+
 ***
 * First, make sure you are in the "linking" folder. There should be a bash script file named "ontobuilt.sh". <br>
 * Second, make sure you are executing the below instructions as the **root user** or as **administrator**.<br>
@@ -57,8 +59,16 @@ _( The output alignment file will be generated )_<br>
 ./ontobuilt.sh prod stop
 ```
 _(For windows user, >> ontobuilt.sh prod stop )_
+```
+--> What you want to build [WEB/BATCH/OAEI]?
+```
+_(Type "web" )_ <br>
 ## OntoConnect UI DELETE
 ```
 ./ontobuilt.sh prod del
 ```
 _(For windows user, >> ontobuilt.sh prod del )_
+```
+--> What you want to build [WEB/BATCH/OAEI]?
+```
+_(Type "web" )_ <br>
