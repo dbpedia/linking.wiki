@@ -28,10 +28,11 @@
 ------> Please Enter Source & Target OWL file path
 ```
 * _(Type the **full path**.)_ <br>
-* _(Copy the **input files (source & target files)** into this path. **Example**, "human.owl" and "mouse.owl" for "Anatomy")_ <br>
-* _(This path should contain both the input files (source & target files) and the **output alignment file** would be generated in the same path.)_ <br>
 * _(This path should only contain **forward-slash (/)**. For windows user, please change the slashes in the path. Do not **append any slash at the end of the path**. )_ <br>
 * _(**Example**:- /Users/xyz/project/OntoConnect/input  )_
+* _(The above path should contain both the **input files** (source & target files) and the **output alignment file** would be generated in the same path.)_ <br>
+* _(Copy the **input files (source & target files)** into the above path. **Example**, "human.owl" and "mouse.owl" for "Anatomy")_ <br>
+* _(**Output alignment file** should be generated in the above path with the current time format (result_yyyy_MM_dd_HH_mm_ss.rdf). **Example**, result_2020_09_08_03_30_44.rdf)_ <br>
 ```
 ------> Please Enter Source OWL file name
 ```
@@ -59,10 +60,11 @@
 ------> Please Enter Source & Target OWL file path
 ```
 * _(Type the **full path**.)_ <br>
-* _(Copy the **input files (source & target files)** into this path. **Example**, "human.owl" and "mouse.owl" for "Anatomy")_ <br>
-* _(This path should contain both the input files (source & target files) and the **output alignment file** would be generated in the same path.)_ <br>
-* _(This path should only contain **forward-slash (/)**. For windows user, please change the slashes in the path. Do not **append any slash at the end of the path.** )_
+* _(This path should only contain **forward-slash (/)**. For windows user, please change the slashes in the path. Do not **append any slash at the end of the path**. )_ <br>
 * _(**Example**:- /Users/xyz/project/OntoConnect/input  )_
+* _(The above path should contain both the **input files** (source & target files) and the **output alignment file** would be generated in the same path.)_ <br>
+* _(Copy the **input files (source & target files)** into the above path. **Example**, "human.owl" and "mouse.owl" for "Anatomy")_ <br>
+* _(**Output alignment file** should be generated in the above path with the current time format (result_yyyy_MM_dd_HH_mm_ss.rdf). **Example**, result_2020_09_08_03_30_44.rdf)_ <br>
 ```
 ------> Please Enter Source OWL file name
 ```
