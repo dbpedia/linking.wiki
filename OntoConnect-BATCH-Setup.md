@@ -22,24 +22,24 @@ _(Type "y" )_
 ```
 --> Choose any one option [WEB/BATCH/OAEI]?
 ```
-_(Type "batch" )_ <br>
-_( Now it will check both the models are present or not. If not then stop the process and Follow [Setup Guide](https://github.com/dbpedia/linking/wiki/Setup_Guide) )_
+* _(Type "batch" )_ <br>
+* _( Now it will check both the models are present or not. If not then stop the process and Follow [Setup Guide](https://github.com/dbpedia/linking/wiki/Setup_Guide) )_
 ```
 ------> Please Enter Source & Target OWL file path
 ```
-_(Type the **full path**.)_ <br>
-_(Copy the **input files (source & target files)** into this path. For example, "human.owl" and "mouse.owl" for "Anatomy")_ <br>
-_(This path should contain both the input files (source & target files) and the **output alignment file** would be generated in the same path.)_ <br>
-_(This path should only contain **forward-slash (/)**. For windows user, please change the slashes in the path. Do not append any slash at the end of the path. )_ <br>
-_(Example:- /Users/xyz/project/OntoConnect/input  )_
+* _(Type the **full path**.)_ <br>
+* _(Copy the **input files (source & target files)** into this path. **Example**, "human.owl" and "mouse.owl" for "Anatomy")_ <br>
+* _(This path should contain both the input files (source & target files) and the **output alignment file** would be generated in the same path.)_ <br>
+* _(This path should only contain **forward-slash (/)**. For windows user, please change the slashes in the path. Do not **append any slash at the end of the path**. )_ <br>
+* _(**Example**:- /Users/xyz/project/OntoConnect/input  )_
 ```
 ------> Please Enter Source OWL file name
 ```
-_(Type only the **source file name** only. For example, "human.owl" for "Anatomy")_
+* _(Type only the **source file name** only. **Example**, "human.owl" for "Anatomy")_
 ```
 ------> Please Enter Target OWL file name
 ```
-_(Type only the **target file name** only. For example, "mouse.owl" for "Anatomy")_
+* _(Type only the **target file name** only. **Example**, "mouse.owl" for "Anatomy")_
 
 #### 1.b) If you **_already created_** the docker image then follow the below instructions.
 ```
@@ -59,18 +59,18 @@ _(Type "batch" )_
 ------> Please Enter Source & Target OWL file path
 ```
 _(Type the **full path**.)_ <br>
-_(Copy the **input files (source & target files)** into this path. For example, "human.owl" and "mouse.owl" for "Anatomy")_ <br>
+_(Copy the **input files (source & target files)** into this path. **Example**, "human.owl" and "mouse.owl" for "Anatomy")_ <br>
 _(This path should contain both the input files (source & target files) and the **output alignment file** would be generated in the same path.)_ <br>
 _(This path should only contain **forward-slash (/)**. For windows user, please change the slashes in the path. Do not append any slash at the end of the path. )_
-_(Example:- /Users/xyz/project/OntoConnect/input  )_
+_(**Example**:- /Users/xyz/project/OntoConnect/input  )_
 ```
 ------> Please Enter Source OWL file name
 ```
-_(Type only the **source file name** only. For example, "human.owl" for "Anatomy")_
+_(Type only the **source file name** only. **Example**, "human.owl" for "Anatomy")_
 ```
 ------> Please Enter Target OWL file name
 ```
-_(Type only the **target file name** only. For example, "mouse.owl" for "Anatomy")_
+_(Type only the **target file name** only. **Example**, "mouse.owl" for "Anatomy")_
 ## 2) OntoConnect BATCH  ~ STOP
 ```
 ./ontobuilt.sh prod stop
@@ -86,6 +86,6 @@ _(Type "batch" )_ <br>
 ```
 _(For windows user, >> ontobuilt.sh prod del )_
 ```
---> What you want to build [WEB/BATCH/OAEI]?
+--> Choose any one option [WEB/BATCH/OAEI]?
 ```
 _(Type "batch" )_ <br>
