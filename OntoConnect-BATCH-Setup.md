@@ -1,15 +1,15 @@
 ## OntoConnect BATCH Setup
    * [OntoConnect BATCH From Source Code - Video demonstration Link](https://www.youtube.com/watch?v=8AI5-92CJdk)
 ***
-* First, make sure you are in the "linking" folder. There should be a bash script file named "ontobuilt.sh". <br>
+* First, make sure you are in the "**linking**" folder. There should be a bash script file named "**ontobuilt.sh**". <br>
 * Second, make sure you are executing the below instructions as the **root user** or as **administrator**.<br>
 * Third, make sure before executing the following instructions, the docker should be started in your local machine.<br>
-  * pull the ubuntu 18:04 by below command
+  * pull the **ubuntu 18:04** by below command
     ```
     docker pull ubuntu:18.04
     ```
-## OntoConnect BATCH START
-### 1) If you are running the batch for the **first time**.
+## 1) OntoConnect BATCH ~ START
+#### 1.a) If you are running the batch for the **_first time_**.
 ```
 ./ontobuilt.sh prod start
 ```
@@ -20,7 +20,7 @@ _(Then it will ask )_
 ```
 _(Type "y" )_
 ```
---> What you want to build [WEB/BATCH/OAEI]?
+--> Choose any one option [WEB/BATCH/OAEI]?
 ```
 _(Type "batch" )_ <br>
 _( Now it will check both the models are present or not. If not then stop the process and Follow [Setup Guide](https://github.com/dbpedia/linking/wiki/Setup_Guide) )_
@@ -41,7 +41,7 @@ _(Type only the **source file name** only. For example, "human.owl" for "Anatomy
 ```
 _(Type only the **target file name** only. For example, "mouse.owl" for "Anatomy")_
 
-### 2) If you already created the docker image then follow the below instructions.
+#### 1.b) If you **_already created_** the docker image then follow the below instructions.
 ```
 ./ontobuilt.sh prod start
 ```
@@ -52,7 +52,7 @@ _(Then it will ask )_
 ```
 _(Type "n" )_
 ```
---> What you want to build [WEB/BATCH/OAEI]?
+--> Choose any one option [WEB/BATCH/OAEI]?
 ```
 _(Type "batch" )_
 ```
@@ -71,16 +71,16 @@ _(Type only the **source file name** only. For example, "human.owl" for "Anatomy
 ------> Please Enter Target OWL file name
 ```
 _(Type only the **target file name** only. For example, "mouse.owl" for "Anatomy")_
-## OntoConnect BATCH STOP
+## 2) OntoConnect BATCH  ~ STOP
 ```
 ./ontobuilt.sh prod stop
 ```
 _(For windows user, >> ontobuilt.sh prod stop )_
 ```
---> What you want to build [WEB/BATCH/OAEI]?
+--> Choose any one option [WEB/BATCH/OAEI]?
 ```
 _(Type "batch" )_ <br>
-## OntoConnect BATCH DELETE
+## 3) OntoConnect BATCH  ~ DELETE
 ```
 ./ontobuilt.sh prod del
 ```
