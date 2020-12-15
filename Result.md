@@ -1,24 +1,30 @@
+The result of the OntoConnect tool of different datasets are as follows
 1. [Anatomy DataSet](#Anatomy_Dataset) <br>
-   http://oaei.ontologymatching.org/2018/anatomy/index.html
+http://oaei.ontologymatching.org/2020/anatomy/index.html
 
-Word Similarity Result
+We have tested the OntoConnect tool on the HOBBIT platform.
+
+The following result is submitted to the OM workshop on August 31st. <br>
+(_http://oaei.ontologymatching.org/2020/results/anatomy/index.html_)
+
 ***
 <table>
 <tr>
-<td>WMD</td><td colspan="2">COSINE</td><td colspan="2">EUCLIDEAN</td>
+<td>Matcher</td> <td>Runtime</td> <td>Precision</td> <td>Recall</td> <td>F-Measure</td>
 </tr>
 <tr>
-<td></td><td>SUM</td><td>MEAN</td><td>SUM</td><td>MEAN</td>
-</tr>
-<tr>
-<td>83.23%</td><td>81.09%</td><td>83.56%</td><td>81.09%</td><td>83.5%</td>
+<td>OntoConnect</td> <td>248</td> <td>0.996</td> <td>0.665</td> <td>0.797</td>
 </tr>
 </table>
 
-After metasimilarity, 
+We have updated the OntoConnect system after submission to the OM workshop, the following is the latest result on the Anatomy dataset.
+***
+<table>
+<tr>
+<td>Matcher</td> <td>Runtime</td> <td>Precision</td> <td>Recall</td> <td>F-Measure</td>
+</tr>
+<tr>
+<td>OntoConnect</td> <td>248</td> <td>0.986</td> <td>0.682</td> <td>0.807</td>
+</tr>
+</table>
 
-* If we consider the first predicted output, the accuracy is 84.4%
-* If we consider the first two predicted output, the accuracy is 87.64%
-* If we consider the first three predicted output, the accuracy is 89.11%
-* If we consider the first four predicted output, the accuracy is 89.97%
-* If we consider the first five predicted output, the accuracy is 90.38%
